@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#24391A;--lime:#C5D93A;--gold:#F5B700;--coral:#FF5E3A;--cream:#FFF6E3;--ink:#1E1A14;--red:#E0244B}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:Poppins,"DejaVu Sans",sans-serif;color:var(--cream)}
+.blob{position:absolute;border-radius:50%;opacity:.16}
+.handle{position:absolute;top:110px;width:100%;text-align:center;font-weight:800;font-size:42px;color:var(--lime)}
+.series{position:absolute;top:172px;width:100%;text-align:center;font-weight:800;font-size:30px;letter-spacing:.14em;color:var(--gold)}
+.scene{inset:260px 70px 470px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:36px}
+.scene>*{zoom:1.1}
+.big{font-weight:800;font-size:100px;line-height:1.06;text-align:center}
+.mid{font-weight:800;font-size:64px;line-height:1.15;text-align:center}
+.hl{color:var(--ink);background:var(--lime);padding:0 18px;border-radius:18px}
+.chip{font-weight:800;font-size:46px;padding:22px 38px;border-radius:999px;display:inline-block}
+.counter{font-weight:800;font-size:230px;line-height:1;color:var(--gold)}
+.bar{width:860px;height:100px;border-radius:50px;background:rgba(255,246,227,.16);position:relative;overflow:hidden}
+.bar i{position:absolute;inset:0;width:0;background:linear-gradient(90deg,var(--coral),var(--gold));border-radius:50px;animation:fill 2.2s cubic-bezier(.3,.8,.3,1) both}
+@keyframes fill{to{width:var(--w)}}
+.label{width:860px;background:var(--cream);color:var(--ink);border-radius:34px;padding:40px 48px;display:grid;gap:18px;font-weight:800;font-size:46px}
+.label small{font-size:32px;font-weight:600;opacity:.7;display:block}
+.mark{padding:10px 18px;border-radius:16px;animation:mk .5s ease-out both}
+@keyframes mk{to{background:var(--lime)}}
+.stamp{font-weight:800;font-size:70px;color:var(--coral);border:10px solid var(--coral);border-radius:16px;padding:6px 30px;transform:rotate(-6deg)}
+.cover{background:radial-gradient(circle at 50% 45%,#C9622B 0,#8F3A1A 55%,#4A1C0C 100%);align-items:center;justify-content:center;gap:22px;text-align:center;padding:0 60px 40px}
+.cover .tag{font-weight:800;font-size:34px;letter-spacing:.1em;background:var(--ink);color:var(--lime);padding:10px 30px;border-radius:999px}
+.cover .num{font-weight:800;font-size:300px;line-height:.9;color:#FFE08A;text-shadow:0 14px 40px rgba(0,0,0,.3)}
+.cover .t{font-weight:800;font-size:96px;line-height:1.05;color:var(--cream)}
+.cover .st{font-weight:800;font-size:60px;color:var(--ink);background:var(--gold);padding:12px 40px;border-radius:20px;transform:rotate(-3deg)}
+</style></head><body>
+<div class="blob" style="width:900px;height:900px;background:var(--lime);left:-420px;top:-300px"></div>
+<div class="blob" style="width:700px;height:700px;background:var(--gold);right:-360px;bottom:120px"></div>
+<div class="handle">@sofrabilimi</div><div class="series">ETİKET ŞAŞIRTMACASI</div>
+
+<section class="cover">
+ <div class="tag">ETİKET ŞAŞIRTMACASI</div>
+ <svg width="300" height="300" viewBox="0 0 200 200"><path d="M100 185 C40 150 25 105 60 75 C85 55 100 70 100 70 C100 70 115 55 140 75 C175 105 160 150 100 185Z" fill="#E0244B" stroke="#1E1A14" stroke-width="7"/><path d="M100 70 q-30-35-55-25 M100 70 q5-45 20-40 M100 70 q35-30 55-15" stroke="#4C9A2A" stroke-width="12" fill="none" stroke-linecap="round"/><circle cx="80" cy="105" r="5" fill="#FFE08A"/><circle cx="115" cy="120" r="5" fill="#FFE08A"/><circle cx="95" cy="145" r="5" fill="#FFE08A"/></svg>
+ <div class="num">%?</div>
+ <div class="t">çilek</div>
+ <div class="st">etikette yazmak zorunda</div>
+</section>
+
+<section class="scene" data-slide="1" data-in="D" data-cam="push">
+ <svg class="bob" width="330" height="330" viewBox="0 0 200 200" data-t="0"><path d="M100 185 C40 150 25 105 60 75 C85 55 100 70 100 70 C100 70 115 55 140 75 C175 105 160 150 100 185Z" fill="#E0244B"/><path d="M100 70 q-30-35-55-25 M100 70 q5-45 20-40 M100 70 q35-30 55-15" stroke="#7BC043" stroke-width="12" fill="none" stroke-linecap="round"/></svg>
+ <div class="big"><span class="w pop" data-t=".1">Çilekli</span> <span class="w pop" data-t=".35">yoğurtta</span><br><span class="hl pop" data-t=".7">ne kadar</span> <span class="pop" data-t=".95">çilek?</span></div>
+ <div class="mid in" data-t="1.8" style="color:var(--gold)">Cevap etikette yazmak zorunda</div>
+</section>
+
+<section class="scene" data-slide="2" data-in="L" data-cam="pan">
+ <div class="mid in" data-t="0">Adında malzeme geçiyorsa</div>
+ <div class="label slideR" data-t=".4"><div class="mark" data-t="1.2">Çilekli Yoğurt<small>kurgusal örnek etiket</small></div><div>Çilek %<span class="count" data-to="12" data-t="1.6" data-dur="1.2">0</span></div></div>
+ <div class="chip drop" data-t="2.4" style="background:var(--gold);color:var(--ink)">miktarı yazmalı</div>
+</section>
+
+<section class="scene" data-slide="3" data-in="R" data-cam="pull">
+ <div class="mid in" data-t="0">Paketin üstünde öne çıkarılan malzeme için de aynı kural</div>
+ <svg class="swing" width="360" height="300" viewBox="0 0 360 300"><rect x="90" y="40" width="180" height="230" rx="26" fill="#FFF6E3"/><rect x="90" y="120" width="180" height="70" fill="#E0244B"/><text x="180" y="170" text-anchor="middle" font-family="Poppins,DejaVu Sans" font-weight="800" font-size="40" fill="#fff">ÇİLEKLİ</text><circle cx="270" cy="60" r="44" fill="#F5B700"/><text x="270" y="74" text-anchor="middle" font-family="Poppins,DejaVu Sans" font-weight="800" font-size="40" fill="#1E1A14">%?</text></svg>
+ <div class="chip pop" data-t="1.4" style="background:var(--lime);color:var(--ink)">yazı ya da resim</div>
+</section>
+
+<section class="scene" data-slide="4" data-in="U" data-cam="push">
+ <div class="mid in" data-t="0">Yüzdeyi şurada bulursun</div>
+ <div class="label flyUp" data-t=".4"><div class="mark" data-t="1">Ürün adının yanında<small>“%10 Meyveli Turta” gibi</small></div></div>
+ <div class="big pop" data-t="1.6" style="font-size:80px;color:var(--gold)">ya da</div>
+ <div class="label flyUp" data-t="2.2"><div class="mark" data-t="2.8">İçindekiler listesinde<small>“meyve %10 (çilek…)” gibi</small></div></div>
+</section>
+
+<section class="scene" data-slide="5" data-in="Z" data-cam="pan">
+ <div class="mid in" data-t="0">Kapsamındaysa ve yüzde yoksa</div>
+ <div class="counter wob" style="color:var(--coral)">?</div>
+ <div class="stamp pop" data-t="1.2">ETİKET EKSİK</div>
+ <div class="mid in" data-t="2.2" style="font-size:50px;opacity:.85">bazı istisnaları var</div>
+</section>
+
+<section class="scene" data-slide="6" data-in="L" data-cam="pull">
+ <div class="mid in" data-t="0">İki ürün arasında kaldın mı?</div>
+ <div style="display:flex;gap:30px;align-items:center">
+  <div class="label slideL" data-t=".4" style="width:380px;font-size:40px">Ürün A<small>%8 çilek</small><div class="bar" style="width:300px;height:50px"><i style="--w:40%" data-t=".8"></i></div></div>
+  <div class="mid pop" data-t="1">vs</div>
+  <div class="label slideR" data-t=".6" style="width:380px;font-size:40px">Ürün B<small>%15 çilek</small><div class="bar" style="width:300px;height:50px"><i style="--w:75%" data-t="1.2"></i></div></div>
+ </div>
+ <div class="chip drop" data-t="2.2" style="background:var(--gold);color:var(--ink)">yüzde + fiyat yan yana</div>
+</section>
+
+<section class="scene" data-slide="7" data-in="Z" data-cam="push">
+ <div class="big in" data-t="0">Dolabındaki<br><span class="hl">çilekli</span> ürüne bak:<br>yüzde kaç?</div>
+ <div style="display:flex;gap:26px"><div class="chip slideL" data-t=".9" style="background:var(--lime);color:var(--ink)"><span class="pulse" style="display:inline-block">Yorumlara yaz</span></div><div class="chip slideR" data-t="1.2" style="background:var(--gold);color:var(--ink)">Kaydet</div></div>
+</section>
+</body></html>
