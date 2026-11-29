@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@500;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<!-- TEMA: GAZETE MANŞETİ (pembe tuz) -->
+<style>
+:root{--paper:#F4EFE3;--ink:#1B1B1B;--red:#C8341E;--grey:#6B675E;--rose:#E9A39A;--gold:#E8B12A;--green:#1E7A3A}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--paper);color:var(--ink);font-family:Poppins,"DejaVu Sans",sans-serif}
+body:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.025) 0 2px,transparent 2px 6px)}
+.mast{position:absolute;top:90px;left:70px;right:70px;border-top:6px solid var(--ink);border-bottom:2px solid var(--ink);padding:14px 0;display:flex;justify-content:space-between;font-weight:700;font-size:28px;letter-spacing:.1em}
+.mast b{font-family:"DM Serif Display",serif;font-size:42px;letter-spacing:0;font-weight:400}
+.scene{inset:260px 70px 470px;display:flex;flex-direction:column;justify-content:center;gap:34px}
+.head{font-family:"DM Serif Display",Georgia,serif;font-size:112px;line-height:1.03}
+.head2{font-family:"DM Serif Display",Georgia,serif;font-size:82px;line-height:1.05}
+.body{font-size:50px;line-height:1.35;font-weight:500}
+.note{font-family:Caveat,cursive;font-size:78px;color:var(--red)}
+.rule{height:4px;background:var(--ink);transform-origin:left;animation:rule .6s ease-out both}
+@keyframes rule{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.mark{background:linear-gradient(var(--gold),var(--gold)) no-repeat 0 85%/0% 38%;animation:mark .8s ease-out both}
+@keyframes mark{to{background-size:100% 38%}}
+.stamp{align-self:center;font-weight:800;font-size:140px;letter-spacing:.05em;color:var(--red);border:16px solid var(--red);border-radius:24px;padding:0 44px;transform:rotate(-9deg);animation:stamp .45s cubic-bezier(.3,1.8,.5,1) both}
+@keyframes stamp{from{opacity:0;transform:rotate(-9deg) scale(2.6)}to{opacity:.92;transform:rotate(-9deg) scale(1)}}
+.col{border-top:4px solid var(--ink);padding-top:16px;font-size:44px;line-height:1.3}
+.col b{display:block;font-family:"DM Serif Display",serif;font-size:60px;font-weight:400}
+.grow{height:70px;background:var(--rose);width:0;border:4px solid var(--ink);animation:gr 1.6s cubic-bezier(.3,.8,.3,1) both}
+@keyframes gr{to{width:var(--w,100%)}}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;width:100%}
+.cell{aspect-ratio:1;border:4px solid var(--ink);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:"DM Serif Display";font-size:70px;background:#fff}
+.cover{background:radial-gradient(circle at 50% 42%,#E8804F,#C9502A 62%,#8E2F14);overflow:hidden}
+.cover>*{position:absolute}
+#sb-sub span{background:var(--ink)!important;color:var(--paper)}
+#sb-prog{background:var(--red)!important}
+</style></head><body>
+<div class="mast"><span>SOFRA BİLİMİ</span><b>Doğru Bilinen Yanlış</b><span>@sofrabilimi</span></div>
+
+<!-- KAPAK: iddia + damga -->
+<section class="cover">
+  <div style="top:480px;left:0;right:0;text-align:center"><span style="background:#FFC94A;color:#4A1C0C;font-weight:800;font-size:34px;letter-spacing:.14em;padding:14px 30px;border-radius:999px">DOĞRU BİLİNEN YANLIŞ</span></div>
+  <svg style="top:590px;left:150px" width="780" height="330" viewBox="0 0 780 330">
+    <g transform="translate(100,10)"><rect x="20" y="60" width="150" height="250" rx="22" fill="#fff" stroke="#3E2415" stroke-width="10"/><rect x="10" y="20" width="170" height="60" rx="16" fill="#C9CDD2" stroke="#3E2415" stroke-width="10"/><circle cx="60" cy="50" r="7" fill="#3E2415"/><circle cx="95" cy="50" r="7" fill="#3E2415"/><circle cx="130" cy="50" r="7" fill="#3E2415"/></g>
+    <g transform="translate(450,10)"><rect x="20" y="60" width="150" height="250" rx="22" fill="#F7B8B0" stroke="#3E2415" stroke-width="10"/><rect x="10" y="20" width="170" height="60" rx="16" fill="#2A1A10" stroke="#3E2415" stroke-width="10"/><polygon points="60,150 90,130 115,165 80,190" fill="#D98078"/><polygon points="100,220 130,205 140,245 105,255" fill="#fff" opacity=".8"/></g>
+  </svg>
+  <div style="top:960px;left:60px;right:60px;text-align:center;font-weight:800;font-size:104px;line-height:1.1;color:#FFF3E0;letter-spacing:-.02em"><span style="position:relative;display:inline-block">PEMBE TUZ<br>DAHA SAĞLIKLI<i style="position:absolute;left:-14px;right:-14px;top:55%;height:12px;background:#FFC94A;border-radius:6px;transform:rotate(-2deg)"></i></span></div>
+  <div style="top:1270px;left:0;right:0;text-align:center"><span style="display:inline-block;background:#FFC94A;color:#3E2415;font-weight:800;font-size:68px;padding:18px 44px;border-radius:18px;transform:rotate(-4deg);box-shadow:0 18px 48px rgba(0,0,0,.35)">ÜSTÜNLÜĞÜ YOK</span></div>
+</section>
+
+<!-- 1: manşet -->
+<section class="scene" data-slide="1" data-in="D" data-cam="pull">
+  <div class="body in" data-t="0">Herkesin bildiği:</div>
+  <div class="head in" data-t=".3">“Pembe tuz daha <span class="mark" data-t="1.2">sağlıklı</span>”</div>
+  <div class="rule" data-t=".2"></div>
+  <div style="display:flex;gap:40px;align-items:flex-end;justify-content:center">
+    <svg class="bob" width="170" height="230" viewBox="0 0 170 230"><rect x="20" y="50" width="130" height="170" rx="20" fill="#fff" stroke="#1B1B1B" stroke-width="8"/><rect x="10" y="14" width="150" height="46" rx="12" fill="#C9CDD2" stroke="#1B1B1B" stroke-width="8"/></svg>
+    <svg class="swing" width="170" height="230" viewBox="0 0 170 230"><rect x="20" y="50" width="130" height="170" rx="20" fill="#F7B8B0" stroke="#1B1B1B" stroke-width="8"/><rect x="10" y="14" width="150" height="46" rx="12" fill="#2A1A10" stroke="#1B1B1B" stroke-width="8"/></svg>
+  </div>
+  <div class="note in" data-t="2.4">gerçekten öyle mi?</div>
+</section>
+
+<!-- 2: üç sebep -->
+<section class="scene" data-slide="2" data-in="L" data-cam="push">
+  <div class="head2 in" data-t="0">Neden böyle <span class="mark" data-t=".8">sanıyoruz?</span></div>
+  <div class="rule" data-t=".3"></div>
+  <div class="col slideL" data-t=".9"><b>Renk</b>Pembe, “içinde bir şey var” hissi veriyor.</div>
+  <div class="col slideL" data-t="1.9"><b>Dağdan çıkıyor</b>Doğal ve el değmemiş görünüyor.</div>
+  <div class="col slideL" data-t="2.9"><b>Beyaz değil</b>Beyaz tuzun işlenmiş olduğu düşünülüyor.</div>
+</section>
+
+<!-- 3: aynı madde -->
+<section class="scene" data-slide="3" data-in="U" data-cam="pan">
+  <div class="head2 in" data-t="0">İkisi de neredeyse <span class="mark" data-t=".8">aynı madde</span></div>
+  <div style="display:flex;gap:30px;align-items:center;justify-content:center">
+    <div style="text-align:center"><svg class="pop" data-t=".3" width="360" height="300" viewBox="0 0 360 300"><rect x="10" y="10" width="340" height="280" rx="18" fill="#fff" stroke="#1B1B1B" stroke-width="8"/><text x="180" y="170" text-anchor="middle" font-family="DM Serif Display,DejaVu Serif" font-size="74">NaCl</text></svg><div class="body" style="font-size:42px">sofra tuzu</div></div>
+    <div class="head" style="font-size:100px">≈</div>
+    <div style="text-align:center"><svg class="pop" data-t=".9" width="360" height="300" viewBox="0 0 360 300"><rect x="10" y="10" width="340" height="280" rx="18" fill="#F7B8B0" stroke="#1B1B1B" stroke-width="8"/><text x="180" y="170" text-anchor="middle" font-family="DM Serif Display,DejaVu Serif" font-size="74">NaCl</text><circle class="pulse" cx="90" cy="70" r="12" fill="#B23A2E"/><circle class="pulse" cx="270" cy="230" r="10" fill="#B23A2E"/><circle class="pulse" cx="280" cy="70" r="9" fill="#B23A2E"/></svg><div class="body" style="font-size:42px">pembe tuz</div></div>
+  </div>
+  <div class="note in" data-t="2.3">renk: demirin pas hali, çok az</div>
+</section>
+
+<!-- 4: ölçüm -->
+<section class="scene" data-slide="4" data-in="R" data-cam="pull">
+  <div class="head2 in" data-t="0">Laboratuvarda <span class="mark" data-t=".6">ölçüldü</span></div>
+  <div class="body in" data-t=".8" style="font-size:44px">Himalaya tuzu, iyot:</div>
+  <div class="grid">
+    <div class="cell zoom" data-t="1.1">0</div><div class="cell zoom" data-t="1.4">0</div><div class="cell zoom" data-t="1.7">0</div><div class="cell zoom" data-t="2">0</div>
+  </div>
+  <div class="note in" data-t="2.4">4 örneğin 4’ünde ölçülemedi</div>
+  <div class="body in" data-t="3.4" style="font-size:44px">Mineral için günde <b class="count" data-to="30" data-t="3.6" data-dur="1.2">0</b> g+ tuz gerekir</div>
+</section>
+
+<!-- 5: hüküm + damga -->
+<section class="scene" data-slide="5" data-in="Z" data-cam="push">
+  <div class="head in" data-t="0" style="font-size:96px">Üstünlüğü<br>yok</div>
+  <div class="stamp" data-t=".9">YANLIŞ</div>
+  <div class="rule" data-t="1.5"></div>
+  <div class="body in" data-t="1.8">Mesele hangi tuz değil,<br><b>ne kadar tuz.</b></div>
+</section>
+
+<!-- 6: etiket -->
+<section class="scene" data-slide="6" data-in="L" data-cam="pan">
+  <div class="note in" data-t="0">alışverişte</div>
+  <div style="border:6px solid var(--ink);background:#fff;padding:30px 34px;transform:rotate(-1.5deg)" class="slideR" data-t=".2">
+    <div style="font-family:'DM Serif Display';font-size:64px">TUZ · 750 g</div>
+    <div style="border:4px dashed var(--red);border-radius:12px;padding:14px 18px;margin-top:14px;font-size:50px;font-weight:700"><span class="mark" data-t="1" style="animation-delay:1s">İYOTLU SOFRA TUZU</span></div>
+  </div>
+  <svg width="700" height="160" viewBox="0 0 700 160" class="bob"><circle cx="90" cy="80" r="62" fill="none" stroke="#C8341E" stroke-width="14"/><line x1="46" y1="36" x2="134" y2="124" stroke="#C8341E" stroke-width="14"/><text x="400" y="105" text-anchor="middle" font-family="Caveat,DejaVu Sans" font-weight="700" font-size="72" fill="#C8341E">açık, etiketsiz tuz</text></svg>
+</section>
+
+<!-- 7 -->
+<section class="scene" data-slide="7" data-in="D" data-cam="pull">
+  <div class="body in" data-t="0">Sen de böyle mi biliyordun?</div>
+  <div class="head in" data-t=".3" style="font-size:104px">“Pembe tuz daha <span class="mark" data-t="1.2">sağlıklı</span>”</div>
+  <div style="display:flex;gap:30px">
+    <div class="stamp" data-t="1.6" style="font-size:80px;border-width:12px;transform:rotate(-4deg)">DOĞRU</div>
+    <div class="stamp" data-t="2.1" style="font-size:80px;border-width:12px;transform:rotate(3deg);color:var(--green);border-color:var(--green)">YANLIŞ</div>
+  </div>
+  <div class="note swing" data-t="2.8">yorumda tartışalım</div>
+</section>
+</body></html>
