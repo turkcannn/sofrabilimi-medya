@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FFF6E3;--ink:#111;--coral:#FF5E3A;--lime:#C5D93A;--gold:#F5B700}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--cream);color:var(--ink);font-family:Poppins,"DejaVu Sans",sans-serif}
+.top{position:absolute;top:100px;left:70px;right:70px;display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:40px}
+.top .tag{background:var(--gold);border:6px solid var(--ink);border-radius:18px;padding:8px 22px;box-shadow:8px 8px 0 var(--ink);font-size:34px;transform:rotate(-2deg)}
+.scene{inset:260px 70px 470px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:34px;text-align:center}
+.card{background:#fff;border:8px solid var(--ink);border-radius:30px;box-shadow:12px 12px 0 var(--ink);padding:30px 38px;font-weight:800}
+.big{font-size:104px;line-height:1.05;font-weight:800}
+.mid{font-size:64px;line-height:1.12;font-weight:800}
+.sm{font-size:46px;line-height:1.2;font-weight:700}
+.coral{background:var(--coral);color:#fff}.lime{background:var(--lime)}.gold{background:var(--gold)}
+.tilt1{transform:rotate(-4deg)}.tilt2{transform:rotate(3deg)}
+.pack{width:420px;background:#fff;border:8px solid var(--ink);border-radius:26px;box-shadow:12px 12px 0 var(--ink);padding:0 0 24px;overflow:hidden;text-align:center;font-weight:800}
+.pack .hd{background:#2E4A22;color:#FFF6E3;font-size:30px;padding:10px}
+.pack .nm{font-size:30px;margin-top:8px}
+.pack .tostw{font-size:104px;line-height:1;letter-spacing:-.02em}
+.arrow{font-size:120px;line-height:1}
+.stamp{font-weight:800;font-size:100px;color:var(--coral);border:14px solid var(--coral);border-radius:22px;padding:0 40px;transform:rotate(-9deg);background:rgba(255,246,227,.9)}
+.stamp.ok{color:#1E7A3A;border-color:#1E7A3A}
+.row{display:flex;gap:30px;justify-content:center;align-items:flex-end}
+.bar{height:34px;border:6px solid var(--ink);border-radius:20px;background:#fff;width:100%;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--coral);animation:fill 1.6s ease-out both;animation-delay:var(--dl,.5s)}
+@keyframes fill{from{width:0}to{width:100%}}
+.chk{display:flex;align-items:center;gap:22px;text-align:left}
+.chk b{flex:none;width:76px;height:76px;border:7px solid var(--ink);border-radius:20px;background:var(--lime);display:flex;align-items:center;justify-content:center;font-size:52px}
+.spin{animation:spin 6s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.wob{animation:wob 1.4s ease-in-out infinite}@keyframes wob{50%{transform:rotate(5deg) translateY(-12px)}}
+.cal{width:380px;text-align:center;overflow:hidden;padding:0}
+.cal .m{background:var(--coral);color:#fff;font-size:44px;padding:12px}
+.cal .d{font-size:200px;line-height:1.05}
+.cover{position:absolute;inset:0;background:radial-gradient(circle at 50% 48%,#FFE3A6 0,#FFF6E3 62%);}
+.cover .seri{position:absolute;top:500px;left:0;right:0;text-align:center}
+.cover .seri span{display:inline-block;background:var(--gold);border:6px solid var(--ink);border-radius:18px;padding:8px 26px;box-shadow:8px 8px 0 var(--ink);font-weight:800;font-size:38px}
+.cover .cheese{position:absolute;top:610px;left:0;right:0;text-align:center}
+.cover .claim{position:absolute;top:960px;left:0;right:0;text-align:center;font-weight:800;font-size:150px;line-height:1;letter-spacing:-.02em}
+.cover .claim s{text-decoration-thickness:16px;text-decoration-color:var(--coral)}
+.cover .st{position:absolute;top:1290px;left:0;right:0;display:flex;justify-content:center}
+#sb-sub span{background:var(--ink)!important;color:#fff!important}
+#sb-prog{background:var(--coral)!important}
+</style></head><body>
+<div class="top"><span>@sofrabilimi</span><span class="tag">ETİKET ŞAŞIRTMACASI</span></div>
+
+<section class="cover">
+ <div class="seri"><span>ETİKET ŞAŞIRTMACASI</span></div>
+ <div class="cheese"><svg width="480" height="400" viewBox="0 0 240 200">
+  <path d="M20 100 L120 40 L220 100 L220 150 L120 190 L20 150Z" fill="#FFC93C" stroke="#111" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M20 100 L120 160 L220 100" fill="none" stroke="#111" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M120 160 L120 190" stroke="#111" stroke-width="7"/>
+  <circle cx="80" cy="112" r="9" fill="#E8A91D" stroke="#111" stroke-width="4"/><circle cx="150" cy="108" r="12" fill="#E8A91D" stroke="#111" stroke-width="4"/><circle cx="120" cy="78" r="7" fill="#E8A91D" stroke="#111" stroke-width="4"/>
+ </svg></div>
+ <div class="claim"><s>TOST</s><br>PEYNİRİ</div>
+ <div class="st"><div class="stamp">ADI DEĞİL</div></div>
+</section>
+
+<section class="scene" data-slide="1" data-in="Z" data-cam="push">
+ <div class="card lime tilt1 pop" data-t=".1"><div class="big">Tost peyniri</div></div>
+ <div class="arrow bob" data-t=".5">↓</div>
+ <div class="card coral tilt2 pop" data-t=".9"><div class="mid">asıl adı ne?</div></div>
+ <div class="pack wob" style="width:300px;padding-bottom:18px"><div class="hd">Örnek Süt</div><div class="tostw" style="font-size:80px">TOST</div></div>
+</section>
+
+<section class="scene" data-slide="2" data-in="R" data-cam="pan">
+ <div class="pack pop" data-t=".1"><div class="hd">Örnek Süt</div>
+  <div class="tostw">TOST</div><div class="nm" style="font-size:44px">PEYNİRİ</div>
+  <div style="font-size:24px;font-weight:700;margin-top:150px;color:#555">eritme peyniri · yağlılık sınıfı</div></div>
+ <div class="card gold sm tilt1 slideL" data-t="1.4">Asıl ad: <b>küçücük</b></div>
+ <div class="mid in" data-t=".7" style="font-size:90px">TOST ↑ dev</div>
+</section>
+
+<section class="scene" data-slide="3" data-in="L" data-cam="pull">
+ <div class="card coral tilt1 drop" data-t=".1"><div class="mid">TOST</div></div>
+ <div class="stamp pop" data-t="1.2" style="font-size:80px">≠ ADI</div>
+ <div class="row"><div class="card lime tilt2 slideR" data-t="2.2"><div class="mid" style="font-size:56px">asıl ad</div></div>
+ <div class="card tilt1 slideL" data-t="2.5"><div class="sm">tost ≤ ad</div></div></div>
+</section>
+
+<section class="scene" data-slide="4" data-in="U" data-cam="push">
+ <div class="card tilt2 pop" data-t=".1"><div class="mid">Eritme peyniri</div><div class="stamp" style="font-size:90px;margin-top:20px;display:inline-block">TAZE YOK</div></div>
+ <div class="card lime tilt1 slideR" data-t="2">
+  <div class="sm" style="margin-bottom:14px">yağlılık sınıfı</div>
+  <div class="bar"><i style="--dl:2.4s"></i></div>
+  <div class="sm" style="margin-top:14px">adla aynı boyda</div></div>
+</section>
+
+<section class="scene" data-slide="5" data-in="D" data-cam="pan">
+ <div class="card cal pop" data-t=".1"><div class="m">NİSAN 2027</div><div class="d"><span class="count" data-to="30" data-t=".5" data-dur="1.5">0</span></div></div>
+ <div class="card gold sm tilt1 flyUp" data-t="2.6">üretici: son tarih</div>
+ <div class="card tilt2 sm slideL" data-t="3.8">rafta eski etiket olabilir</div>
+</section>
+
+<section class="scene" data-slide="6" data-in="R" data-cam="push">
+ <div class="card chk pop" data-t=".2"><b>✓</b><div class="sm">paketi çevir</div></div>
+ <div class="card chk lime pop" data-t="1.6"><b>✓</b><div class="sm">asıl adı bul</div></div>
+ <div class="card chk gold pop" data-t="3"><b>✓</b><div class="sm">yağlılık yazısına bak</div></div>
+</section>
+
+<section class="scene" data-slide="7" data-in="Z" data-cam="pull">
+ <div class="card coral tilt1 pop" data-t=".1"><div class="big" style="font-size:88px">Asıl adı ne?</div></div>
+ <div class="card tilt2 slideL" data-t="1.2"><div class="mid">Yorumlara yaz</div></div>
+ <div class="row"><div class="card lime pop wob" data-t="2.2"><div class="mid">KAYDET</div></div></div>
+</section>
+</body></html>
