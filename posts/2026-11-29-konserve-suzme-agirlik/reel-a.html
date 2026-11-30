@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<!-- TEMA: LAB EKRANI (konserve süzme ağırlık) -->
+<style>
+:root{--bg:#0E1A2B;--aqua:#2EC4B6;--amber:#F5B700;--coral:#FF5E3A;--ink:#EAF6F5;--dim:#7FA3B5;--lime:#C5D93A}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);color:var(--ink);font-family:Poppins,"DejaVu Sans",sans-serif}
+body:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(46,196,182,.08) 1px,transparent 1px) 0 0/100% 60px,linear-gradient(90deg,rgba(46,196,182,.08) 1px,transparent 1px) 0 0/60px 100%}
+.band{position:absolute;top:96px;left:70px;right:70px;display:flex;justify-content:space-between;font-family:"IBM Plex Mono","DejaVu Sans Mono",monospace;font-size:28px;font-weight:700;letter-spacing:.08em;color:var(--aqua);border-bottom:2px solid rgba(46,196,182,.35);padding-bottom:16px}
+.band b{color:var(--amber)}
+.scene{inset:270px 70px 470px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:36px}
+.big{font-weight:800;font-size:92px;line-height:1.06;text-align:center;letter-spacing:-.02em}
+.mid{font-weight:700;font-size:58px;line-height:1.2;text-align:center}
+.mono{font-family:"IBM Plex Mono","DejaVu Sans Mono",monospace}
+.aq{color:var(--aqua)}.am{color:var(--amber)}.co{color:var(--coral)}
+.panel{border:3px solid rgba(46,196,182,.5);border-radius:28px;padding:30px 36px;background:rgba(19,38,60,.8);width:100%;display:grid;gap:14px}
+.lbl{font-family:"IBM Plex Mono","DejaVu Sans Mono",monospace;font-size:28px;letter-spacing:.12em;color:var(--dim)}
+.verdict{font-family:"IBM Plex Mono","DejaVu Sans Mono",monospace;font-weight:700;font-size:46px;padding:20px 40px;border-radius:18px}
+.scan{position:absolute;left:0;right:0;height:4px;background:linear-gradient(90deg,transparent,var(--aqua),transparent);box-shadow:0 0 28px var(--aqua);animation:scan 2.6s ease-in-out infinite alternate both}
+@keyframes scan{from{top:8%}to{top:70%}}
+.blink{animation:blink 1.1s steps(2) infinite both}@keyframes blink{50%{opacity:.25}}
+.can{width:300px;height:380px;border-radius:26px;border:8px solid var(--aqua);background:#13263C;position:relative;overflow:hidden}
+.can .liq{position:absolute;left:0;right:0;bottom:0;height:78%;background:linear-gradient(#7fd6e8,#2a8fb0)}
+.can .liq.drain{animation:drain 1.8s ease-in both}
+@keyframes drain{to{height:30%}}
+.corn{position:absolute;width:44px;height:56px;border-radius:50%;background:var(--amber);bottom:18px}
+.bars{display:flex;gap:50px;align-items:flex-end}
+.bar{width:260px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.bar .v{font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:56px}
+.cw{width:100%;height:300px;display:flex;align-items:flex-end}
+.col{width:100%;border-radius:14px 14px 0 0;height:0;animation:grow 1.4s cubic-bezier(.3,.9,.3,1) both}
+@keyframes grow{to{height:var(--h)}}
+.nm{font-size:34px;font-weight:700;text-align:center}
+.eq{display:flex;align-items:center;gap:30px;font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:80px}
+.chip{font-family:"IBM Plex Mono",monospace;font-size:40px;font-weight:700;padding:18px 30px;border-radius:18px;border:3px solid var(--aqua);color:var(--aqua)}
+.check{display:flex;align-items:center;gap:26px;font-size:46px;font-weight:700}
+.check i{flex:none;width:70px;height:70px;border-radius:50%;background:var(--aqua);color:#07131F;display:grid;place-items:center;font-style:normal;font-size:46px}
+.btn{font-size:44px;font-weight:700;padding:26px 44px;border-radius:999px;background:var(--aqua);color:#07131F}
+#sb-sub span{background:rgba(7,19,31,.82)!important;border:2px solid rgba(46,196,182,.4)}
+#sb-prog{background:var(--aqua)!important}
+.cover{background:#3E2415;color:#FFF3E0}
+.cover:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,rgba(245,166,35,.36),transparent 62%)}
+.cover>*{position:relative}
+.cover .rozet{font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:34px;letter-spacing:.1em;color:#F5A623}
+.cover .claim{font-weight:800;font-size:140px;line-height:1.02;letter-spacing:-.02em;text-align:center}
+.cover .claim b{color:#F5A623;font-weight:800}
+.cover .stamp{font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:64px;color:#3E2415;background:#F5A623;padding:20px 46px;border-radius:18px;transform:rotate(-5deg)}
+</style></head><body>
+<section class="cover">
+  <div class="rozet">ETİKET ŞAŞIRTMACASI</div>
+  <svg width="340" height="340" viewBox="0 0 300 300"><g transform="translate(150,150)"><ellipse cx="0" cy="-100" rx="92" ry="22" fill="#B8BEC4"/><path d="M-92 -100 V90 a92 24 0 0 0 184 0 V-100" fill="#8E969D"/><rect x="-92" y="-40" width="184" height="90" fill="#C5D93A"/><circle cx="-30" cy="5" r="14" fill="#F5B700"/><circle cx="8" cy="5" r="14" fill="#F5B700"/><circle cx="44" cy="5" r="14" fill="#F5B700"/></g></svg>
+  <div class="claim"><b>400 g</b><br>yazıyor</div>
+  <div class="stamp">yiyecek kaç g?</div>
+</section>
+<div class="band"><span>@sofrabilimi</span><b>ETİKET ŞAŞIRTMACASI</b></div>
+
+<section class="scene" data-slide="1" data-in="Z" data-cam="push">
+  <div class="scan"></div>
+  <div class="can pop" data-t="0"><div class="liq"></div><div class="corn" style="left:40px"></div><div class="corn" style="left:100px"></div><div class="corn" style="left:160px"></div><div class="corn" style="left:220px"></div></div>
+  <div class="big"><span class="in" data-t=".2">Kutuda <span class="am">400 g</span></span><br><span class="in" data-t=".7">yiyeceğin kaç gram?</span></div>
+  <div class="mono blink in" data-t="1.4" style="font-size:40px;color:var(--coral)">[ ÖLÇÜM BAŞLIYOR ]</div>
+</section>
+
+<section class="scene" data-slide="2" data-in="L" data-cam="pan">
+  <div class="mid in" data-t="0">Net miktar</div>
+  <div class="eq in" data-t=".3"><span class="am"><span class="count" data-to="400" data-t=".3" data-dur="1.4">0</span> g</span></div>
+  <div class="panel in" data-t="1">
+    <div class="lbl">İÇİNDE NE VAR?</div>
+    <div style="display:flex;gap:20px;flex-wrap:wrap"><div class="chip pop" data-t="1.4" style="color:#7fd6e8;border-color:#7fd6e8">SU / TUZLU SU</div><div class="chip pop" data-t="1.8" style="color:var(--amber);border-color:var(--amber)">YİYECEK</div></div>
+  </div>
+  <div class="verdict pop" data-t="2.4" style="background:var(--aqua);color:#07131F">SU DA DAHİL</div>
+</section>
+
+<section class="scene" data-slide="3" data-in="D" data-cam="pull">
+  <div class="mid in" data-t="0">Etikette iki rakam</div>
+  <div class="eq">
+    <div class="can in" data-t=".2" style="width:150px;height:190px;border-width:6px"><div class="liq"></div></div>
+    <span class="in co" data-t=".7">−</span>
+    <svg class="pop" data-t=".9" width="110" height="150" viewBox="0 0 110 150"><path d="M55 8 C30 50 14 78 20 105 a35 35 0 0 0 70 0 C96 78 80 50 55 8Z" fill="#7fd6e8"/></svg>
+    <span class="in aq" data-t="1.3">=</span>
+    <div class="chip pop" data-t="1.5" style="font-size:44px;border-color:var(--amber);color:var(--amber)">SÜZME</div>
+  </div>
+  <div class="panel in" data-t="2"><div class="lbl">SU, SALAMURA, SİRKE İÇİNDEKİ ÜRÜN</div><div class="mid" style="font-size:52px">Net miktar + <span class="am">süzme ağırlık</span></div></div>
+</section>
+
+<section class="scene" data-slide="4" data-in="R" data-cam="push">
+  <div class="mid in" data-t="0">Sıvıyı süz</div>
+  <div style="display:flex;align-items:center;gap:40px">
+    <div class="can" style="width:260px;height:330px"><div class="liq drain" data-t=".3"></div><div class="corn" style="left:30px"></div><div class="corn" style="left:90px"></div><div class="corn" style="left:150px"></div><div class="corn" style="left:200px"></div></div>
+    <div class="in aq" data-t="1.3" style="font-size:120px">→</div>
+    <div class="mono am bob in" data-t="1.5" style="font-size:150px;font-weight:700"><span class="count" data-to="260" data-t="1.6" data-dur="1.2">0</span></div>
+  </div>
+  <div class="verdict pop" data-t="2.6" style="background:var(--amber);color:#07131F">GERÇEK YİYECEK</div>
+</section>
+
+<section class="scene" data-slide="5" data-in="U" data-cam="pan">
+  <div class="lbl in" data-t="0">NET 400 g · İKİ KUTU · SÜZME AĞIRLIK</div>
+  <div class="bars">
+    <div class="bar"><div class="v am"><span class="count" data-to="240" data-t=".3" data-dur="1.4">0</span> g</div><div class="cw"><div class="col" data-t=".3" style="--h:200px;background:linear-gradient(#F5B700,#B98B00)"></div></div><div class="nm">Kutu A</div></div>
+    <div class="bar"><div class="v aq"><span class="count" data-to="280" data-t=".5" data-dur="1.4">0</span> g</div><div class="cw"><div class="col" data-t=".5" style="--h:250px;background:linear-gradient(#2EC4B6,#1A7A72)"></div></div><div class="nm">Kutu B</div></div>
+  </div>
+  <div class="verdict pop" data-t="2" style="background:var(--lime);color:#07131F">FİYATI BUNA GÖRE KIYASLA</div>
+</section>
+
+<section class="scene" data-slide="6" data-in="Z" data-cam="pull">
+  <div class="mid in" data-t="0">Üreticiysen</div>
+  <div class="panel in" data-t=".4" style="border-color:rgba(255,94,58,.6)">
+    <div class="lbl co">ETİKET KONTROLÜ</div>
+    <div class="check"><i>✓</i><span>Net miktar</span></div>
+    <div class="check" style="opacity:1"><i class="pop shake" data-t="1.2" style="background:var(--coral);color:#fff">!</i><span class="co">Süzme ağırlık eksik</span></div>
+  </div>
+  <div class="verdict pop" data-t="1.8" style="background:var(--coral);color:#fff">ZORUNLU BİLGİ EKSİK</div>
+</section>
+
+<section class="scene" data-slide="7" data-in="D" data-cam="push">
+  <div class="big in" data-t="0">Konserveden<br><span class="aq">en çok ne</span><br>alıyorsun?</div>
+  <div style="display:flex;gap:26px"><div class="btn pop pulse" data-t=".8">Yorumlara yaz</div><div class="btn pop" data-t="1.1" style="background:var(--amber)">Kaydet</div></div>
+</section>
+</body></html>
