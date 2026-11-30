@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@500;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F4EFE3;--ink:#1B1B1B;--red:#C8341E;--gold:#E8B12A;--choc:#5A3420}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--paper);color:var(--ink);font-family:Poppins,"DejaVu Sans",sans-serif}
+body:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.025) 0 2px,transparent 2px 6px)}
+.mast{position:absolute;top:90px;left:70px;right:70px;border-top:6px solid var(--ink);border-bottom:2px solid var(--ink);padding:14px 0;display:flex;justify-content:space-between;font-weight:700;font-size:30px;letter-spacing:.1em}
+.mast b{font-family:"DM Serif Display",serif;font-size:42px;letter-spacing:0;font-weight:400}
+.scene{inset:260px 70px 470px;display:flex;flex-direction:column;justify-content:center;gap:34px}
+.head{font-family:"DM Serif Display",Georgia,serif;font-size:112px;line-height:1.02}
+.head2{font-family:"DM Serif Display",Georgia,serif;font-size:84px;line-height:1.05}
+.body{font-size:50px;line-height:1.35;font-weight:500}
+.rule{height:4px;background:var(--ink);transform-origin:left;animation:rule .6s ease-out both}
+@keyframes rule{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.note{font-family:Caveat,cursive;font-size:80px;color:var(--red)}
+.stamp{align-self:center;font-weight:800;font-size:120px;color:var(--red);border:14px solid var(--red);border-radius:22px;padding:0 44px;transform:rotate(-9deg)}
+.mark{background:linear-gradient(var(--gold),var(--gold)) no-repeat 0 85%/0% 38%;animation:mark .8s ease-out both}
+@keyframes mark{to{background-size:100% 38%}}
+.carton{align-self:center}
+.bar{height:60px;border:5px solid var(--ink);background:#fff;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--red);animation:fill 1.8s ease-out both;animation-delay:var(--dl,.6s);width:var(--w,50%);transform-origin:left}
+@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.col{border-top:4px solid var(--ink);padding-top:14px;font-size:44px;line-height:1.25}
+.col b{display:block;font-family:"DM Serif Display",serif;font-size:60px;font-weight:400}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.counter{font-family:"DM Serif Display",serif;font-size:260px;line-height:1}
+.cross{position:relative;display:inline-block}
+.cross:after{content:"";position:absolute;left:-8px;right:-8px;top:50%;height:10px;background:var(--red);transform:rotate(-3deg)}
+.swing2{transform-origin:top center;animation:sw 2.4s ease-in-out infinite}@keyframes sw{50%{transform:rotate(4deg)}}
+.cover{position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,#FFD98A 0,#F4EFE3 62%)}
+.cover .seri{position:absolute;top:490px;left:0;right:0;text-align:center;font-weight:800;font-size:38px;letter-spacing:.12em}
+.cover .seri span{background:var(--ink);color:var(--paper);padding:8px 26px}
+.cover .carton{position:absolute;top:580px;left:90px}
+.cover .num{position:absolute;top:560px;right:60px;font-family:"DM Serif Display",serif;font-size:330px;line-height:1;color:var(--red);letter-spacing:-.04em}
+.cover .sub{position:absolute;top:900px;right:60px;width:500px;font-family:"DM Serif Display",serif;font-size:80px;line-height:1.05;text-align:left}
+.cover .rozet{position:absolute;top:1330px;left:0;right:0;text-align:center}
+.cover .rozet span{display:inline-block;font-weight:800;font-size:60px;background:var(--gold);padding:14px 40px;border:6px solid var(--ink);transform:rotate(-3deg)}
+#sb-sub span{background:var(--ink)!important;color:var(--paper)!important}
+#sb-prog{background:var(--red)!important}
+</style></head><body>
+<div class="mast"><span>SOFRA BİLİMİ</span><b>Etiket Şaşırtmacası</b><span>@sofrabilimi</span></div>
+
+<section class="cover">
+ <div class="seri"><span>ÇİKOLATALI SÜT</span></div>
+ <svg class="carton" width="400" height="640" viewBox="0 0 200 320">
+  <path d="M40 60 L100 20 L160 60 L160 300 L40 300Z" fill="#fff" stroke="#1B1B1B" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M40 60 L160 60" stroke="#1B1B1B" stroke-width="7"/>
+  <path d="M40 60 q15 50 30 0 q15 70 30 0 q15 50 30 0 q15 35 30 0 V60Z" fill="#5A3420"/>
+  <rect x="62" y="170" width="76" height="60" fill="#5A3420" stroke="#1B1B1B" stroke-width="5"/>
+  <path d="M62 190 H138 M62 210 H138 M88 170 V230 M113 170 V230" stroke="#F4EFE3" stroke-width="3"/>
+  <text x="100" y="268" text-anchor="middle" font-family="Poppins,DejaVu Sans" font-weight="800" font-size="20">SÜT</text>
+ </svg>
+ <div class="num">%5</div>
+ <div class="sub">en fazla eklenebilir</div>
+ <div class="rozet"><span>İLAVE ŞEKER</span></div>
+</section>
+
+<section class="scene" data-slide="1" data-in="L" data-cam="push">
+ <div class="body in" data-t="0">Yeni kural:</div>
+ <div class="head in" data-t=".3">Şekerin ne kadar olduğu <span class="mark" data-t="1.4">önde</span> yazacak</div>
+ <div class="rule" data-t=".2"></div>
+ <svg class="carton bob" width="150" height="220" viewBox="0 0 200 300"><path d="M40 50 L100 15 L160 50 L160 290 L40 290Z" fill="#fff" stroke="#1B1B1B" stroke-width="8"/><path d="M40 50 q15 50 30 0 q15 70 30 0 q15 50 30 0 q15 35 30 0 V50Z" fill="#5A3420"/></svg>
+</section>
+
+<section class="scene" data-slide="2" data-in="D" data-cam="pan">
+ <div class="cols">
+  <div class="col slideL" data-t=".2"><b>Önde</b>dev çikolata resmi
+   <svg width="200" height="200" viewBox="0 0 200 200"><rect x="30" y="40" width="140" height="120" fill="#5A3420" stroke="#1B1B1B" stroke-width="6"/><path d="M30 80H170M30 120H170M77 40V160M123 40V160" stroke="#F4EFE3" stroke-width="4"/></svg></div>
+  <div class="col slideR" data-t=".8"><b>Arkada</b>küçük tablo
+   <svg width="200" height="200" viewBox="0 0 200 200"><rect x="30" y="30" width="140" height="150" fill="#fff" stroke="#1B1B1B" stroke-width="6"/><path d="M50 60H150M50 85H150M50 110H120M50 135H140" stroke="#999" stroke-width="7"/><circle cx="140" cy="140" r="26" fill="none" stroke="#C8341E" stroke-width="8"/><path d="M158 160L185 188" stroke="#C8341E" stroke-width="10"/></svg></div>
+ </div>
+ <div class="note in" data-t="2.2">bakmak için çevirmek gerekiyordu</div>
+</section>
+
+<section class="scene" data-slide="3" data-in="R" data-cam="push">
+ <div class="head2 in" data-t=".1" style="background:var(--ink);color:var(--paper);padding:18px 26px;text-align:center">“% … ilave şeker içerir”</div>
+ <div class="body" style="font-weight:700"><span class="in" data-t="1">İlave şeker</span>
+  <div class="bar"><i style="--w:100%;--dl:1.6s"></i></div></div>
+ <div class="head in" data-t="2.4" style="display:flex;align-items:baseline;gap:20px">en fazla %<span class="count" data-to="5" data-t="2.6" data-dur="1.2">0</span></div>
+</section>
+
+<section class="scene" data-slide="4" data-in="U" data-cam="pull">
+ <div class="head2 in" data-t=".1"><span class="cross">Glukoz</span><br><span class="cross">Fruktoz şurubu</span></div>
+ <div class="stamp pop" data-t="1.2">YOK</div>
+ <div class="body in" data-t="2.8">Yalnızca <b>beyaz şeker</b>.</div>
+</section>
+
+<section class="scene" data-slide="5" data-in="L" data-cam="pan">
+ <div class="counter in" data-t=".1">31</div>
+ <div class="head2 in" data-t=".6">Mart 2027</div>
+ <div class="rule" data-t=".8"></div>
+ <div class="col in" data-t="1.8"><b>Üretici için son tarih</b></div>
+ <div class="note in" data-t="3.6">rafta eski etiketli kutu da olabilir</div>
+</section>
+
+<section class="scene" data-slide="6" data-in="D" data-cam="push">
+ <div class="cols">
+  <div class="col in" data-t=".2"><b>Kutu A</b><div class="bar"><i style="--w:90%;--dl:.8s"></i></div><span class="count" data-to="4.5" data-dec="1" data-t=".8" data-dur="1.4">0</span> %</div>
+  <div class="col in" data-t=".6"><b>Kutu B</b><div class="bar"><i style="--w:55%;--dl:1s"></i></div><span class="count" data-to="2.8" data-dec="1" data-t="1" data-dur="1.4">0</span> %</div>
+ </div>
+ <div class="note in" data-t="1.8">temsili örnek</div>
+ <div class="head2 in" data-t="3.4">Etiketli, <span class="mark" data-t="3.9">kayıtlı</span> ürünü seç.</div>
+</section>
+
+<section class="scene" data-slide="7" data-in="Z" data-cam="pull">
+ <div class="head in" data-t="0">Kutunun önünde kaç yüzde yazıyor?</div>
+ <div class="rule" data-t=".3"></div>
+ <div class="note in" data-t="1.6">yorumlara yaz ↓</div>
+</section>
+</body></html>
