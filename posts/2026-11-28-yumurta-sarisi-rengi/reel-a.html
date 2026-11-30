@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700;800&display=swap" rel="stylesheet">
+<!-- TEMA: KİNETİK GECE (yumurta sarısı) -->
+<style>
+:root{--bg:#24391A;--lime:#C5D93A;--gold:#F5B700;--coral:#FF5E3A;--cream:#FFF6E3;--ink:#1E1A14;--org:#F08A00}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:Poppins,"DejaVu Sans",sans-serif;color:var(--cream)}
+.handle{position:absolute;top:110px;width:100%;text-align:center;font-weight:700;font-size:40px;color:var(--lime)}
+.series{position:absolute;top:170px;width:100%;text-align:center;font-size:30px;font-weight:700;letter-spacing:.14em;color:var(--gold)}
+.blob{position:absolute;border-radius:50%;opacity:.16}
+.scene{inset:260px 70px 470px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:40px}
+.big{font-weight:800;font-size:96px;line-height:1.06;text-align:center;letter-spacing:-.02em}
+.mid{font-weight:700;font-size:60px;line-height:1.15;text-align:center}
+.hl{color:var(--ink);background:var(--lime);padding:0 18px;border-radius:18px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.chip{font-size:44px;font-weight:700;padding:20px 34px;border-radius:999px}
+.row{display:flex;gap:30px;align-items:center;justify-content:center}
+.egg{width:230px;height:230px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.egg i{width:120px;height:120px;border-radius:50%;display:block}
+.stamp{font-weight:800;font-size:100px;color:#fff;background:var(--coral);padding:6px 50px;border-radius:22px;transform:rotate(-7deg)}
+.bar{width:860px;height:90px;border-radius:45px;background:rgba(255,246,227,.15);position:relative;overflow:hidden}
+.bar i{position:absolute;left:0;top:0;bottom:0;border-radius:45px;width:0;animation:fill 1.6s cubic-bezier(.3,.8,.3,1) both}
+@keyframes fill{to{width:var(--w)}}
+.bar b{position:absolute;left:30px;top:0;line-height:90px;font-size:40px;color:var(--ink);z-index:2}
+.bar s{position:absolute;right:30px;top:0;line-height:90px;font-size:44px;font-weight:800;color:var(--cream);text-decoration:none;z-index:2}
+.btn{font-size:46px;font-weight:700;padding:28px 46px;border-radius:999px;background:var(--lime);color:var(--ink)}
+.dot{position:absolute;width:20px;height:20px;border-radius:50%;background:var(--org)}
+#sb-sub span{background:rgba(0,0,0,.5)!important}
+.cover{background:#3E2415;color:#FFF3E0}
+.cover:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,rgba(245,166,35,.36),transparent 62%)}
+.cover>*{position:relative}
+.cover .rozet{font-family:"DejaVu Sans Mono",monospace;font-weight:700;font-size:34px;letter-spacing:.1em;color:#F5A623}
+.cover .claim{font-weight:800;font-size:120px;line-height:1.04;text-align:center;letter-spacing:-.02em}
+.cover .claim b{position:relative;display:inline-block;font-weight:800}
+.cover .claim b:after{content:"";position:absolute;left:-14px;right:-14px;top:50%;height:12px;background:#E03E1A;border-radius:6px;transform:rotate(-1.5deg)}
+.cover .st{font-weight:800;font-size:64px;color:#3E2415;background:#F5A623;padding:18px 44px;border-radius:18px;transform:rotate(-5deg)}
+</style></head><body>
+<section class="cover">
+  <div class="rozet">DOĞRU BİLİNEN YANLIŞ</div>
+  <svg width="340" height="300" viewBox="0 0 340 300"><ellipse cx="170" cy="150" rx="160" ry="130" fill="#FFF3E0"/><circle cx="170" cy="150" r="78" fill="#F08A00"/><ellipse cx="148" cy="124" rx="24" ry="14" fill="#FFB84A"/></svg>
+  <div class="claim"><b>KOYU SARI</b><br>= KÖY</div>
+  <div class="st">rengi yem belirler</div>
+</section>
+<div class="blob" style="width:900px;height:900px;background:var(--lime);left:-420px;top:-300px"></div>
+<div class="blob" style="width:700px;height:700px;background:var(--gold);right:-360px;bottom:120px"></div>
+<div class="handle">@sofrabilimi</div><div class="series">DOĞRU BİLİNEN YANLIŞ</div>
+
+<section class="scene" data-slide="1" data-in="Z" data-cam="push">
+  <div class="row"><div class="egg pop" data-t="0"><i style="background:#F2E3A0"></i></div><div class="egg pop" data-t=".3"><i style="background:var(--org)"></i></div></div>
+  <div class="big" style="line-height:1.25;font-size:90px"><span class="in" data-t=".4">“Koyu sarı</span><br><span class="in" data-t=".8">= köy yumurtası</span><br><span class="in hl" data-t="1.2">= besleyici”</span></div>
+  <div class="mid in" data-t="2.4" style="color:var(--gold)">Doğru mu?</div>
+</section>
+
+<section class="scene" data-slide="2" data-in="L" data-cam="pan">
+  <div class="mid in" data-t="0">Tavuk rengi üretemez</div>
+  <div class="row"><div class="chip pop" data-t=".5" style="background:var(--gold);color:var(--ink)">sarı-turuncu bitki boyası</div></div>
+  <div class="in" data-t="1" style="font-size:110px">↓</div>
+  <div class="row"><div class="egg pop" data-t="1.6"><i style="background:var(--org)"></i></div><div class="mid in hl" data-t="2">yemden gelir</div></div>
+</section>
+
+<section class="scene" data-slide="3" data-in="R" data-cam="pull">
+  <div class="mid in" data-t="0">Aynı tavuklar, üç ayrı mısır</div>
+  <div class="row" style="gap:40px">
+    <div style="text-align:center" class="drop" data-t=".3"><div class="egg" style="width:250px;height:250px"><i style="background:#F2E3A0"></i></div><div class="mid" style="font-size:44px;margin-top:14px">beyaz</div></div>
+    <div style="text-align:center" class="drop" data-t=".8"><div class="egg" style="width:250px;height:250px"><i style="background:#F5B700"></i></div><div class="mid" style="font-size:44px;margin-top:14px">sarı</div></div>
+    <div style="text-align:center" class="drop" data-t="1.3"><div class="egg" style="width:250px;height:250px"><i style="background:var(--org)"></i></div><div class="mid" style="font-size:44px;margin-top:14px">turuncu</div></div>
+  </div>
+  <div class="mid in" data-t="2.2">Renk puanı <span class="hl">1-2 → 6 → 9</span></div>
+</section>
+
+<section class="scene" data-slide="4" data-in="U" data-cam="push">
+  <div class="mid in" data-t="0">Türkiye'de ölçülen renk</div>
+  <div class="bar in" data-t=".3"><i data-t=".5" style="--w:84%;background:var(--gold)"></i><b>Organik</b><s>9,55</s></div>
+  <div class="bar in" data-t=".6"><i data-t=".9" style="--w:94%;background:#F5A000"></i><b>Kafessiz</b><s>10,70</s></div>
+  <div class="bar in" data-t=".9"><i data-t="1.3" style="--w:100%;background:var(--coral)"></i><b>Kafes</b><s>11,40</s></div>
+  <div class="mid in" data-t="2.4" style="font-size:46px">en koyu: kafes</div>
+</section>
+
+<section class="scene" data-slide="5" data-in="Z" data-cam="pull">
+  <div class="big in" data-t="0" style="font-size:88px">Koyu sarı<br>= köy?</div>
+  <div class="stamp pop" data-t=".9">DEĞİL</div>
+  <div class="mid in" data-t="1.7">Renk yemi gösterir</div>
+</section>
+
+<section class="scene" data-slide="6" data-in="D" data-cam="push">
+  <div class="big in" data-t="0"><span style="text-decoration:line-through;opacity:.5">Renge</span><br><span class="hl">damgaya</span> bak</div>
+  <div class="row"><div class="chip pop" data-t=".9" style="background:var(--cream);color:var(--ink);font-family:'DejaVu Sans Mono',monospace;border:6px dashed var(--coral)">00000-00 · YT:12/11/26</div></div>
+  <div class="mid in" data-t="1.6">Kayıtlı, damgalı, etiketli</div>
+</section>
+
+<section class="scene" data-slide="7" data-in="L" data-cam="pan">
+  <div class="big in" data-t="0">Sen de böyle mi<br><span class="hl">biliyordun?</span></div>
+  <div class="row"><div class="btn pop pulse" data-t=".8">Yorumda tartışalım</div><div class="btn pop" data-t="1.1" style="background:var(--gold)">Kaydet</div></div>
+</section>
+</body></html>
