@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#24391A;--lime:#C5D93A;--gold:#F5B700;--coral:#FF5E3A;--cream:#FFF6E3;--ink:#1E1A14}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:Poppins,"DejaVu Sans",sans-serif;color:var(--cream)}
+.handle{position:absolute;top:110px;width:100%;text-align:center;font-weight:700;font-size:40px;color:var(--lime)}
+.series{position:absolute;top:170px;width:100%;text-align:center;font-size:30px;font-weight:700;letter-spacing:.14em;color:var(--gold)}
+.blob{position:absolute;border-radius:50%;opacity:.16}
+.scene{position:absolute;inset:260px 70px 470px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:36px}
+.big{font-weight:800;font-size:100px;line-height:1.05;text-align:center;letter-spacing:-.02em}
+.mid{font-weight:700;font-size:62px;line-height:1.15;text-align:center}
+.hl{color:var(--ink);background:var(--lime);padding:0 18px;border-radius:18px}
+.pop{animation:pop .55s cubic-bezier(.2,1.6,.4,1) both;display:inline-block}@keyframes pop{from{opacity:0;transform:translateY(60px) scale(.6)}to{opacity:1;transform:none}}
+.rise{animation:rise .6s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+.drop{animation:drop .6s cubic-bezier(.2,1.5,.4,1) both}@keyframes drop{from{opacity:0;transform:translateY(-140px) rotate(-8deg)}to{opacity:1;transform:none}}
+.bob{animation:bob 1.5s ease-in-out infinite alternate both}@keyframes bob{from{transform:translateY(-12px) rotate(-3deg)}to{transform:translateY(12px) rotate(3deg)}}
+.wob{transform-origin:50% 90%;animation:wob .9s ease-in-out infinite alternate both}@keyframes wob{from{transform:rotate(-10deg)}to{transform:rotate(10deg)}}
+.chip{font-size:46px;font-weight:700;padding:22px 38px;border-radius:999px}
+.counter{font-weight:800;font-size:230px;line-height:1;color:var(--gold)}
+.bars{width:900px;display:grid;gap:26px}
+.brow{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:center;font-size:46px;font-weight:700}
+.trk{height:92px;border-radius:46px;background:rgba(255,246,227,.15);overflow:hidden}
+.trk i{display:block;height:100%;border-radius:46px;width:0;animation:fillw 2s cubic-bezier(.3,.8,.3,1) both;font-style:normal;color:var(--ink);font-weight:800;line-height:92px;padding-left:28px;white-space:nowrap}
+@keyframes fillw{to{width:var(--w)}}
+.stamp{font-weight:800;font-size:76px;color:#fff;background:var(--coral);padding:10px 40px;border-radius:18px;animation:slam .35s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes slam{from{opacity:0;transform:scale(2.4) rotate(-12deg)}to{opacity:1;transform:rotate(-6deg)}}
+.cover{background:radial-gradient(circle at 50% 42%,#F5A04A 0,#D2552F 45%,#6E2A12 100%);color:#FFF3E0;z-index:40}
+.cover .rozet{font-weight:800;font-size:36px;letter-spacing:.1em;background:#3E2415;color:#FFC94A;padding:14px 32px;border-radius:999px}
+.cover .num{font-weight:800;font-size:330px;line-height:.85;color:#FFF3E0;text-shadow:0 20px 50px rgba(74,28,12,.4)}
+.cover .unit{font-weight:800;font-size:110px;color:#FFC94A;line-height:1}
+.cover .alt{font-weight:800;font-size:60px;color:#3E2415;background:#FFC94A;padding:16px 40px;border-radius:20px}
+.cover{gap:26px}
+.fade{animation:fd .5s ease-out both}@keyframes fd{from{opacity:0}to{opacity:1}}
+</style></head><body>
+<div class="blob" style="width:900px;height:900px;background:var(--lime);left:-420px;top:-300px"></div>
+<div class="blob" style="width:700px;height:700px;background:var(--gold);right:-360px;bottom:120px"></div>
+<div class="handle">@sofrabilimi</div><div class="series">DOĞRU BİLİNEN YANLIŞ</div>
+
+<section class="cover">
+  <div class="rozet">DOĞRU BİLİNEN YANLIŞ</div>
+  <svg width="380" height="340" viewBox="0 0 200 180"><ellipse cx="95" cy="110" rx="70" ry="50" fill="#FFF3E0" stroke="#3E2415" stroke-width="7"/><path d="M150 85 q35 -40 15 -70 q-30 20 -35 55Z" fill="#FFF3E0" stroke="#3E2415" stroke-width="7"/><circle cx="150" cy="40" r="6" fill="#3E2415"/><path d="M165 28 l24 6 l-22 10Z" fill="#F5B700" stroke="#3E2415" stroke-width="4"/><path d="M148 18 q4 -14 12 -2 q8 -12 10 4" fill="#E03E1A" stroke="#3E2415" stroke-width="4"/><path d="M80 170 v-22 M110 170 v-22" stroke="#F5B700" stroke-width="9" stroke-linecap="round"/></svg>
+  <div class="num">42</div><div class="unit">GÜN</div>
+  <div class="alt">hormon yüzünden mü?</div>
+</section>
+
+<section class="scene" data-slide="1" data-in="D" data-cam="push">
+  <div class="mid"><span class="pop" data-t="0">“Market tavuğu</span> <span class="pop" data-t=".3">hormonlu”</span></div>
+  <div class="big"><span class="pop hl" data-t=".8">Doğru mu?</span></div>
+  <div class="counter wob" data-t="1.4" style="color:var(--coral);font-size:200px"><span class="rise" data-t="1.4" style="display:inline-block">?</span></div>
+</section>
+
+<section class="scene" data-slide="2" data-in="L" data-cam="pan">
+  <div class="mid rise" data-t="0">Kırk iki günde</div>
+  <div class="counter"><span class="count" data-to="2.2" data-dec="1" data-t=".3" data-dur="2.2">0</span> <span style="font-size:90px">kg</span></div>
+  <div class="chip drop" data-t="2.4" style="background:var(--gold);color:var(--ink)">Böyle düşünmen normal</div>
+</section>
+
+<section class="scene" data-slide="3" data-in="R" data-cam="pull">
+  <div class="mid rise" data-t="0">Hızın sebebi</div>
+  <div style="display:flex;gap:30px;align-items:center">
+    <div class="chip drop" data-t=".4" style="background:var(--coral);color:#fff;text-decoration:line-through">hormon</div>
+    <div class="big pop" data-t="1.4" style="font-size:80px">→</div>
+    <div class="chip drop" data-t="1.8" style="background:var(--lime);color:var(--ink)">ISLAH</div>
+  </div>
+  <div class="mid rise" data-t="3" style="font-size:50px">en hızlı büyüyenleri seç,<br>kuşaklar boyu çiftleştir</div>
+</section>
+
+<section class="scene" data-slide="4" data-in="U" data-cam="push">
+  <div class="mid rise" data-t="0">Aynı yem, 42. gün</div>
+  <div class="bars">
+    <div class="brow"><span class="rise" data-t=".2">1957</span><div class="trk"><i data-t=".4" style="--w:49%;background:#8FD3F4">586 g</i></div></div>
+    <div class="brow"><span class="rise" data-t=".4">1978</span><div class="trk"><i data-t=".6" style="--w:100%;background:var(--gold)">1.205 g</i></div></div>
+  </div>
+  <div class="stamp" data-t="3.4">FARK IRKTAN</div>
+</section>
+
+<section class="scene" data-slide="5" data-in="Z" data-cam="pull">
+  <div class="big rise" data-t="0" style="font-size:90px">Türkiye'de hormon</div>
+  <svg class="bob" width="300" height="300" viewBox="0 0 200 200"><circle cx="100" cy="100" r="80" fill="none" stroke="#FF5E3A" stroke-width="16"/><path d="M45 155 L155 45" stroke="#FF5E3A" stroke-width="16"/><rect x="70" y="92" width="64" height="16" rx="6" fill="#FFF6E3" transform="rotate(-45 100 100)"/></svg>
+  <div class="stamp" data-t="1" style="background:var(--lime);color:var(--ink)">YASAK</div>
+  <div class="mid rise" data-t="2.6" style="font-size:48px">100 bin tavuğu tek tek iğnelemek pratik değil</div>
+</section>
+
+<section class="scene" data-slide="6" data-in="L" data-cam="push">
+  <div class="mid rise" data-t="0">Markette</div>
+  <div style="display:grid;gap:24px">
+    <div class="chip drop" data-t=".4" style="background:var(--lime);color:var(--ink)">✓ Etiketli, paketli</div>
+    <div class="chip drop" data-t="1.1" style="background:var(--lime);color:var(--ink)">✓ Üreticisi belli</div>
+    <div class="chip drop" data-t="2" style="background:var(--cream);color:var(--ink)">“Hormonsuz” için fazla ödeme</div>
+  </div>
+  <div class="stamp" data-t="2.9" style="font-size:60px">GEREK YOK</div>
+</section>
+
+<section class="scene" data-slide="7" data-in="D" data-cam="pan">
+  <div class="big rise" data-t="0">Sen de böyle mi<br><span class="hl">biliyordun?</span></div>
+  <div style="display:flex;gap:28px"><div class="chip drop wob" data-t=".8" style="background:var(--lime);color:var(--ink)">Yorumda tartışalım</div><div class="chip drop" data-t="1.1" style="background:var(--gold);color:var(--ink)">Kaydet</div></div>
+</section>
+</body></html>
