@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFF6E3;--ink:#111;--coral:#FF5E3A;--lime:#C5D93A;--gold:#F5B700;--sky:#8FD3F4}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:Poppins,"DejaVu Sans",sans-serif;color:var(--ink)}
+body:before{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(17,17,17,.09) 3px,transparent 3.5px) 0 0/44px 44px}
+.top{position:absolute;top:110px;width:100%;text-align:center;font-weight:800;font-size:40px}
+.top b{display:inline-block;background:var(--ink);color:var(--lime);padding:6px 24px;border-radius:14px;margin-right:12px}
+.series{position:absolute;top:185px;width:100%;text-align:center;font-weight:800;font-size:32px;letter-spacing:.12em;color:var(--coral)}
+.scene{position:absolute;inset:260px 70px 470px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px}
+.card{background:#fff;border:8px solid var(--ink);border-radius:36px;box-shadow:12px 12px 0 var(--ink);padding:30px 40px;font-weight:800;text-align:center}
+.big{font-weight:800;font-size:100px;line-height:1.05;text-align:center}
+.mid{font-weight:800;font-size:62px;line-height:1.15;text-align:center}
+.tilt{rotate:-4deg}.tilt2{rotate:3deg}
+.sticker{display:inline-block;padding:14px 34px;border:8px solid var(--ink);border-radius:26px;box-shadow:10px 10px 0 var(--ink);font-weight:800;font-size:56px}
+.stamp{font-weight:800;font-size:70px;color:var(--coral);border:10px solid var(--coral);border-radius:20px;padding:6px 30px;transform:rotate(-8deg)}
+.row{display:flex;gap:34px;align-items:center;justify-content:center}
+.chk{width:120px;height:120px;border-radius:50%;border:8px solid var(--ink);display:grid;place-items:center;font-size:76px;font-weight:800}
+.col{display:flex;flex-direction:column;gap:26px;align-items:center}
+.cover{background:radial-gradient(circle at 50% 42%,#F28A3C 0,#D2552F 45%,#7A2A12 100%);color:#FFF3E0;z-index:40}
+.cover .seri{font-weight:800;font-size:36px;letter-spacing:.1em;background:#3E2415;color:#FFC94A;padding:14px 32px;border-radius:999px;margin-bottom:10px}
+.cover .claim{font-weight:800;font-size:128px;line-height:1.05;position:relative;display:inline-block}
+.cover .claim:after{content:"";position:absolute;left:-20px;right:-20px;top:50%;height:16px;background:#fff;border-radius:8px;transform:rotate(-3deg);box-shadow:0 0 0 4px #3E2415}
+.cover .stampc{font-weight:800;font-size:84px;color:#3E2415;background:#FFC94A;padding:22px 52px;border-radius:20px;transform:rotate(-5deg);box-shadow:0 16px 40px rgba(0,0,0,.35)}
+.bob{animation:bob 1.6s ease-in-out infinite alternate both}@keyframes bob{from{transform:translateY(-10px) rotate(-3deg)}to{transform:translateY(10px) rotate(3deg)}}
+.wob{animation:wob .8s ease-in-out infinite alternate both;transform-origin:50% 90%}@keyframes wob{from{transform:rotate(-9deg)}to{transform:rotate(9deg)}}
+.pulse{animation:pulse 1s ease-in-out infinite alternate both}@keyframes pulse{from{transform:scale(1)}to{transform:scale(1.08)}}
+.spring{animation:spring .7s cubic-bezier(.2,1.7,.4,1) both}@keyframes spring{from{opacity:0;transform:scale(.3) rotate(-14deg)}to{opacity:1;transform:none}}
+.slam{animation:slam .35s cubic-bezier(.2,1.4,.4,1) both}@keyframes slam{from{opacity:0;transform:scale(2.4) rotate(-8deg)}to{opacity:1;transform:rotate(-8deg)}}
+.draw path{stroke-dasharray:400;stroke-dashoffset:400;animation:draw .8s ease-out both}@keyframes draw{to{stroke-dashoffset:0}}
+.fill{animation:fillw 1.6s cubic-bezier(.3,.8,.3,1) both}@keyframes fillw{from{width:0}to{width:var(--w)}}
+</style></head><body>
+<div class="top"><b>@sofrabilimi</b></div><div class="series">ETİKET ŞAŞIRTMACASI</div>
+
+<section class="cover">
+  <div class="seri">ETİKET ŞAŞIRTMACASI</div>
+  <svg width="380" height="420" viewBox="0 0 200 240"><rect x="78" y="6" width="44" height="36" rx="8" fill="#2E86C1" stroke="#3E2415" stroke-width="6"/><path d="M80 40 H120 L148 96 V210 a16 16 0 0 1 -16 16 H68 a16 16 0 0 1 -16 -16 V96Z" fill="#FFF3E0" stroke="#3E2415" stroke-width="7"/><rect x="52" y="118" width="96" height="62" fill="#2E86C1"/><text x="100" y="158" text-anchor="middle" font-family="Poppins,DejaVu Sans" font-weight="800" font-size="26" fill="#fff">AYRAN</text></svg>
+  <div class="claim">KÖY AYRANI</div>
+  <div class="stampc">ETİKETTE OLAMAZ</div>
+</section>
+
+<section class="scene" data-slide="1" data-in="Z" data-cam="push">
+  <div class="spring" data-t="0"><svg class="bob" width="360" height="400" viewBox="0 0 200 240"><rect x="78" y="6" width="44" height="36" rx="8" fill="#2E86C1" stroke="#111" stroke-width="7"/><path d="M80 40 H120 L148 96 V210 a16 16 0 0 1 -16 16 H68 a16 16 0 0 1 -16 -16 V96Z" fill="#fff" stroke="#111" stroke-width="8"/><rect x="52" y="118" width="96" height="62" fill="#2E86C1" stroke="#111" stroke-width="6"/><text x="100" y="158" text-anchor="middle" font-family="Poppins,DejaVu Sans" font-weight="800" font-size="26" fill="#fff">AYRAN</text></svg></div>
+  <div class="big"><span class="spring" style="display:inline-block" data-t=".3">İçinde</span> <span class="sticker tilt spring" style="background:var(--lime);display:inline-block" data-t=".6">canlı bakteri</span> <span class="spring" style="display:inline-block" data-t=".9">var mı?</span></div>
+</section>
+
+<section class="scene" data-slide="2" data-in="L" data-cam="pan">
+  <div class="card tilt spring" data-t="0" style="font-size:60px;background:var(--gold)">“Köy” ayranı</div>
+  <div class="card tilt2 spring" data-t=".6" style="font-size:60px;background:var(--sky)">“%100” yazısı</div>
+  <div class="card tilt spring" data-t="1.2" style="font-size:60px;background:var(--lime)">“Ev” yoğurdu</div>
+  <div class="stamp slam" data-t="2.8">YER ALAMAZ</div>
+</section>
+
+<section class="scene" data-slide="3" data-in="R" data-cam="pull">
+  <div class="row">
+    <div class="card spring" data-t="0" style="font-size:46px">Süt</div><div class="mid spring" data-t=".2">+</div>
+    <div class="card spring" data-t=".4" style="font-size:46px;background:var(--lime)">Bakteri</div><div class="mid spring" data-t=".6">→</div>
+    <div class="card spring" data-t=".8" style="font-size:46px;background:var(--gold)">Ayran</div>
+  </div>
+  <div class="card spring" data-t="2.2" style="font-size:50px;background:#fff;width:880px">Sonra ısıtılırsa<br>bakteriler ölür</div>
+  <div class="stamp slam" data-t="3.6" style="font-size:60px">AYRAN DENEMEZ</div>
+</section>
+
+<section class="scene" data-slide="4" data-in="U" data-cam="push">
+  <div class="big spring" data-t="0">Bu bir<br><span class="sticker tilt" style="background:var(--lime)">AD KURALI</span></div>
+  <div class="row"><div class="chk spring" data-t=".9" style="background:var(--lime)">✓</div><div class="mid spring" data-t="1.1">ürün kötü<br>demek değil</div></div>
+</section>
+
+<section class="scene" data-slide="5" data-in="D" data-cam="pan">
+  <div class="mid spring" data-t="0">Doğru etikette</div>
+  <div class="card" style="width:900px;text-align:left;display:grid;gap:22px;font-size:48px">
+    <div class="spring" data-t=".4">✓ Yağ sınıfı: tam yağlı</div>
+    <div class="spring" data-t="1.2">✓ Yağ oranı ön yüzde</div>
+    <div class="spring" data-t="2">✓ Protein oranı ön yüzde</div>
+  </div>
+  <svg class="draw" width="700" height="60" viewBox="0 0 700 60"><path data-t="2.8" d="M10 40 Q180 0 350 30 T690 20" stroke="#FF5E3A" stroke-width="12" fill="none" stroke-linecap="round"/></svg>
+</section>
+
+<section class="scene" data-slide="6" data-in="Z" data-cam="pull">
+  <div class="mid spring" data-t="0">Şişeyi çevir</div>
+  <svg class="wob" width="300" height="300" viewBox="0 0 200 200"><circle cx="85" cy="85" r="55" fill="#fff" stroke="#111" stroke-width="12"/><path d="M125 125 L180 180" stroke="#111" stroke-width="22" stroke-linecap="round"/><path d="M62 85 l16 18 l32 -38" stroke="#2E9E4F" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div class="sticker spring tilt2" data-t="1.2" style="background:var(--lime)">KAYITLI + ETİKETLİ</div>
+</section>
+
+<section class="scene" data-slide="7" data-in="L" data-cam="push">
+  <div class="card tilt spring" data-t="0" style="font-size:66px;line-height:1.2;background:#fff">Evdeki ayranda<br><span style="background:var(--gold);padding:0 14px;border-radius:12px">yağ ve protein oranı</span><br>yazıyor mu?</div>
+  <div class="row"><div class="sticker spring pulse" data-t="1.2" style="background:var(--lime)">Yorumlara yaz</div><div class="sticker spring" data-t="1.5" style="background:var(--coral);color:#fff">Kaydet</div></div>
+</section>
+</body></html>
