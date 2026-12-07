@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<!-- TEMA: LAB EKRANI -->
+<style>
+:root{--bg:#0E1A2B;--aqua:#2EC4B6;--amber:#F5B700;--coral:#FF5E3A;--ink:#EAF6F5;--dim:#7FA3B5}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);color:var(--ink);font-family:Poppins,"DejaVu Sans",sans-serif}
+body:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(46,196,182,.08) 1px,transparent 1px) 0 0/100% 60px,linear-gradient(90deg,rgba(46,196,182,.08) 1px,transparent 1px) 0 0/60px 100%}
+.mono{font-family:"IBM Plex Mono","DejaVu Sans Mono",monospace}
+.band{position:absolute;top:110px;left:70px;right:70px;display:flex;justify-content:space-between;font-family:"IBM Plex Mono","DejaVu Sans Mono",monospace;font-size:28px;font-weight:700;letter-spacing:.1em;color:var(--aqua);border-bottom:2px solid rgba(46,196,182,.4);padding-bottom:14px}
+.band b{color:var(--amber)}
+.scene{inset:260px 70px 470px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:36px;text-align:center}
+.big{font-weight:800;font-size:90px;line-height:1.08;letter-spacing:-.02em}
+.mid{font-weight:700;font-size:56px;line-height:1.2}
+.am{color:var(--amber)} .aq{color:var(--aqua)} .co{color:var(--coral)}
+.panel{border:3px solid rgba(46,196,182,.55);border-radius:26px;background:rgba(19,38,60,.85);padding:30px 38px;width:100%}
+.lbl{font-family:"IBM Plex Mono","DejaVu Sans Mono",monospace;font-size:28px;letter-spacing:.14em;color:var(--dim)}
+.scan{position:absolute;left:0;right:0;height:5px;background:linear-gradient(90deg,transparent,var(--aqua),transparent);box-shadow:0 0 30px var(--aqua);animation:sc 2.4s ease-in-out infinite alternate both}
+@keyframes sc{from{top:0}to{top:94%}}
+.verd{font-family:"IBM Plex Mono","DejaVu Sans Mono",monospace;font-weight:700;font-size:54px;padding:18px 40px;border-radius:18px;border:5px solid;opacity:0;animation:pp .45s cubic-bezier(.2,1.7,.4,1) both}
+@keyframes pp{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+.bar{height:46px;border-radius:12px;background:rgba(46,196,182,.15);border:2px solid rgba(46,196,182,.5);overflow:hidden}
+.bar i{display:block;height:100%;width:0;animation:fl 1.5s cubic-bezier(.3,.9,.3,1) both}
+@keyframes fl{to{width:var(--w)}}
+.loaf{display:flex;flex-direction:column;align-items:center;gap:12px;width:290px}
+.cover{position:absolute;inset:0;background:#3E2415;color:#FFF3E0;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px}
+.cover:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 46%,rgba(245,166,35,.42),transparent 62%)}
+.cover>*{position:relative}
+.cover .rows{display:flex;gap:20px;margin-top:6px}
+</style></head><body>
+<div class="band"><span>@sofrabilimi</span><b>DOĞRU BİLİNEN YANLIŞ</b></div>
+
+<section class="cover">
+  <div class="mono" style="font-size:36px;color:#F5A623;letter-spacing:.12em;font-weight:700">ESMER GÖRÜNEN EKMEK</div>
+  <div style="font-weight:800;font-size:430px;line-height:.9;color:#FFF3E0;text-shadow:0 22px 50px rgba(0,0,0,.35)">3</div>
+  <div style="font-weight:800;font-size:120px;line-height:1;color:#F5A623">AYRI EKMEK</div>
+  <svg width="760" height="170" viewBox="0 0 760 170"><g stroke="#2B1608" stroke-width="5"><ellipse cx="120" cy="100" rx="105" ry="62" fill="#C98B4B"/><ellipse cx="380" cy="100" rx="105" ry="62" fill="#8A5127"/><ellipse cx="640" cy="100" rx="105" ry="62" fill="#4E2A12"/></g><g stroke="#2B1608" stroke-width="5" stroke-linecap="round" fill="none"><path d="M70 70 L96 100 M120 62 L146 92 M170 72 L192 100"/><path d="M330 70 L356 100 M380 62 L406 92 M430 72 L452 100"/><path d="M590 70 L616 100 M640 62 L666 92 M690 72 L712 100"/></g></svg>
+</section>
+
+<section class="scene" data-slide="1" data-in="Z" data-cam="push">
+  <div class="panel pop" data-t=".1"><div class="lbl">İDDİA</div><div class="big">“Esmer ekmek<br>tam buğday<br>ekmeğidir”</div></div>
+  <div class="verd co" style="border-color:var(--coral)" data-t="1.0">DOĞRU MU ?</div>
+  <div class="mono aq" style="font-size:34px;letter-spacing:.2em" data-t="1.4">ANALİZ EDİLİYOR…</div>
+</section>
+
+<section class="scene" data-slide="2" data-in="L" data-cam="pan">
+  <div class="scan"></div>
+  <svg width="440" height="260" viewBox="0 0 440 260" class="bob"><ellipse cx="220" cy="140" rx="200" ry="100" fill="#4E2A12" stroke="#2B1608" stroke-width="6"/><path d="M120 110 L160 150 M200 96 L240 138 M286 108 L326 150" stroke="#2B1608" stroke-width="8" stroke-linecap="round"/></svg>
+  <div class="panel in" data-t=".7"><div class="lbl">KOYU RENK KAYNAĞI</div><div class="mid">katılan <span class="am">kavrulmuş malt</span><br>da olabilir</div></div>
+</section>
+
+<section class="scene" data-slide="3" data-in="U" data-cam="push">
+  <div class="lbl in" data-t=".1">TAM BUĞDAY UNU =</div>
+  <svg width="300" height="420" viewBox="0 0 300 420"><ellipse cx="150" cy="210" rx="120" ry="190" fill="#8A5A2B" stroke="#4A2D12" stroke-width="6"/><ellipse cx="150" cy="200" rx="86" ry="150" fill="#F1DDB0" class="pop" data-t=".5"/><ellipse cx="150" cy="330" rx="34" ry="30" fill="#F5B700" class="pop" data-t=".9"/></svg>
+  <div class="mid in" data-t="1.2">tanenin <span class="am">hiçbir yeri</span><br>ayrılmadan öğütülür</div>
+</section>
+
+<section class="scene" data-slide="4" data-in="R" data-cam="pull">
+  <div class="lbl in" data-t=".1">RAFTAKİ ÜÇ AYRI ÜRÜN</div>
+  <div style="display:flex;gap:26px">
+    <div class="loaf pop" data-t=".5"><svg width="150" height="100" viewBox="0 0 150 100"><ellipse cx="75" cy="55" rx="68" ry="38" fill="#C98B4B"/></svg><div class="mono aq" style="font-size:34px;font-weight:700">KEPEKLİ</div><div class="bar"  style="width:100%"><i style="--w:25%;background:var(--aqua);animation-delay:.9s"></i></div></div>
+    <div class="loaf pop" data-t=".9"><svg width="150" height="100" viewBox="0 0 150 100"><ellipse cx="75" cy="55" rx="68" ry="38" fill="#8A5127"/></svg><div class="mono aq" style="font-size:34px;font-weight:700">TAM BUĞDAY UNLU</div><div class="bar" style="width:100%"><i style="--w:60%;background:var(--aqua);animation-delay:1.3s"></i></div></div>
+    <div class="loaf pop" data-t="1.3"><svg width="150" height="100" viewBox="0 0 150 100"><ellipse cx="75" cy="55" rx="68" ry="38" fill="#4E2A12"/></svg><div class="mono aq" style="font-size:34px;font-weight:700">TAM BUĞDAY</div><div class="bar" style="width:100%"><i style="--w:100%;background:var(--aqua);animation-delay:1.7s"></i></div></div>
+  </div>
+  <div class="mono" style="font-size:32px;color:var(--dim)" data-t="2">tam buğday payı ↑</div>
+</section>
+
+<section class="scene" data-slide="5" data-in="D" data-cam="push">
+  <div class="panel in" data-t=".1"><div class="lbl">KOYU RENK</div><div class="big">tam buğdayın<br><span class="am">kanıtı değil</span></div></div>
+  <div class="verd co" style="border-color:var(--coral)" data-t="1.0">SONUÇ: YANLIŞ</div>
+</section>
+
+<section class="scene" data-slide="6" data-in="L" data-cam="pan">
+  <div class="big in" data-t=".1">Rengine değil,<br><span class="aq">adına bak</span></div>
+  <div class="panel slideR" data-t=".8" style="transform:rotate(-2deg)"><div class="lbl">KURGUSAL ETİKET · İÇİNDEKİLER</div><div class="mid"><span style="background:rgba(245,183,0,.3);padding:0 10px;border-radius:8px" class="am">tam buğday unu</span>, su, maya, tuz</div></div>
+  <div class="verd aq" style="border-color:var(--aqua)" data-t="1.7">İLK SIRADA OLSUN</div>
+</section>
+
+<section class="scene" data-slide="7" data-in="Z" data-cam="pull">
+  <div class="big in" data-t=".1">Sen de böyle mi<br>biliyordun?</div>
+  <div class="verd am" style="border-color:var(--amber)" data-t=".9">YORUMDA TARTIŞALIM</div>
+  <div class="mono aq pulse" style="font-size:80px" data-t="1.5">↓</div>
+</section>
+</body></html>
