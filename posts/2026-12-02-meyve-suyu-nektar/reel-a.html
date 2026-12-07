@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Poppins:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#22303C;--blue:#BFD8EE;--hl:#FFE86B;--red:#E0452B;--green:#2E8B3E}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#fff;color:var(--ink);font-family:Poppins,"DejaVu Sans",sans-serif}
+body:before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--blue) 2px,transparent 2px),linear-gradient(90deg,var(--blue) 2px,transparent 2px);background-size:60px 60px;opacity:.6}
+.top{position:absolute;top:100px;left:0;right:0;text-align:center}
+.top b{font-family:Caveat,"DejaVu Sans",cursive;font-size:72px}
+.top span{display:block;font-weight:700;font-size:32px;letter-spacing:.14em;color:var(--red);margin-top:6px}
+.scene{inset:260px 70px 470px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;text-align:center}
+.big{font-weight:800;font-size:96px;line-height:1.08}
+.mid{font-weight:700;font-size:60px;line-height:1.18}
+.hand{font-family:Caveat,"DejaVu Sans",cursive;font-size:84px;line-height:1}
+.hl{background:linear-gradient(transparent 20%,var(--hl) 20%,var(--hl) 88%,transparent 88%);padding:0 10px}
+.draw path,.draw circle,.draw rect,.draw line{stroke-dasharray:1200;stroke-dashoffset:1200;animation:dr 1.4s ease-out both;animation-delay:var(--dl,0s)}
+@keyframes dr{to{stroke-dashoffset:0}}
+.carton{display:block}
+.row{display:flex;gap:34px;align-items:flex-end;justify-content:center}
+.tag{font-weight:700;font-size:44px;padding:16px 30px;border:5px solid var(--ink);border-radius:18px;background:#fff}
+.tag.r{border-color:var(--red);color:var(--red)}.tag.g{border-color:var(--green);color:var(--green)}
+.bars{width:900px;display:flex;flex-direction:column;gap:20px}
+.br{display:grid;grid-template-columns:200px 1fr;gap:16px;align-items:center;font-weight:700;font-size:46px}
+.tr{height:64px;border:5px solid var(--ink);border-radius:14px;background:#fff;position:relative;overflow:hidden}
+.tr i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--hl);animation:fw 1.6s cubic-bezier(.3,.8,.3,1) both;animation-delay:var(--dl)}
+.tr em{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-style:normal;font-size:40px;font-weight:800}
+@keyframes fw{to{width:var(--w)}}
+.chk{display:flex;flex-direction:column;gap:20px;align-items:flex-start;font-weight:700;font-size:52px}
+.chk div{display:flex;gap:22px;align-items:center}
+.cover{background:#D2552F;color:#FFF3E0;gap:28px;overflow:hidden}
+.cover:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,rgba(255,220,150,.4),transparent 62%)}
+.cover>*{position:relative}
+.cover .seri{font-weight:800;font-size:34px;letter-spacing:.1em;color:#4A1C0C;background:#FFC94A;padding:14px 30px;border-radius:999px}
+.cover .claim{font-weight:800;font-size:112px;line-height:1.1;letter-spacing:-.02em}
+.cover .claim u{text-decoration:none;color:#FFC94A}
+.cover .st{font-weight:800;font-size:60px;color:#fff;background:#4A1C0C;padding:18px 40px;border-radius:16px;transform:rotate(-3deg)}
+.wob{transform-origin:50% 90%;animation:wb 1s ease-in-out infinite alternate both}
+@keyframes wb{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+</style></head><body>
+<div class="top"><b>@sofrabilimi</b><span>ETİKET ŞAŞIRTMACASI</span></div>
+
+<section class="cover">
+  <div class="seri">ETİKET ŞAŞIRTMACASI</div>
+  <svg width="560" height="360" viewBox="0 0 560 360"><g transform="translate(20,30)"><path d="M0 60 L150 20 V300 L0 300Z" fill="#8DBE3A"/><rect x="20" y="110" width="110" height="100" rx="14" fill="#fff"/><circle cx="75" cy="150" r="26" fill="#E0452B"/><text x="75" y="196" font-size="22" font-weight="800" text-anchor="middle" fill="#22303C" font-family="DejaVu Sans">ELMA</text></g><g transform="translate(300,30)"><path d="M0 60 L150 20 V300 L0 300Z" fill="#8DBE3A"/><rect x="20" y="110" width="110" height="100" rx="14" fill="#fff"/><circle cx="75" cy="150" r="26" fill="#E0452B"/><text x="75" y="196" font-size="22" font-weight="800" text-anchor="middle" fill="#22303C" font-family="DejaVu Sans">ELMA</text></g><text x="280" y="190" font-size="110" font-weight="800" text-anchor="middle" fill="#FFF3E0" font-family="DejaVu Sans">?</text></svg>
+  <div class="claim"><u>ELMA</u> yazıyor,<br>ama yarısı…</div>
+  <div class="st">KUTUYU ÇEVİR</div>
+</section>
+
+<section class="scene" data-slide="1" data-in="U" data-cam="push">
+  <div class="big in" data-t="0">İkisinde de <span class="hl">“elma”</span> yazıyor</div>
+  <svg class="draw" width="880" height="160" viewBox="0 0 880 160"><path d="M20 90 C 200 20, 420 160, 860 70" fill="none" stroke="#E0452B" stroke-width="12" stroke-linecap="round" data-t="0.4" style="--dl:.4s"/></svg>
+  <div class="hand pop" data-t="1.2" style="color:var(--red)">birinin yarısı su olabilir</div>
+</section>
+
+<section class="scene" data-slide="2" data-in="L" data-cam="pan">
+  <div class="mid in" data-t="0">Aynı elma resmi, iki ayrı ürün</div>
+  <div class="row">
+    <div class="slideL" data-t=".4"><svg class="carton" width="300" height="380" viewBox="0 0 150 190"><path d="M0 30 L110 10 V180 L0 180Z" fill="#8DBE3A" stroke="#22303C" stroke-width="4"/><rect x="14" y="60" width="80" height="70" rx="10" fill="#fff"/><circle cx="54" cy="86" r="16" fill="#E0452B"/></svg><div class="tag" style="margin-top:14px">Meyve suyu</div></div>
+    <div class="slideR" data-t=".9"><svg class="carton" width="300" height="380" viewBox="0 0 150 190"><path d="M0 30 L110 10 V180 L0 180Z" fill="#8DBE3A" stroke="#22303C" stroke-width="4"/><rect x="14" y="60" width="80" height="70" rx="10" fill="#fff"/><circle cx="54" cy="86" r="16" fill="#E0452B"/></svg><div class="tag r" style="margin-top:14px">Meyve nektarı</div></div>
+  </div>
+</section>
+
+<section class="scene" data-slide="3" data-in="R" data-cam="pull">
+  <div class="mid in" data-t="0">Nektara su katılır, ama sınır var</div>
+  <div class="bars">
+    <div class="br"><span>Limon</span><div class="tr"><i style="--w:50%;--dl:.4s"></i><em>%25</em></div></div>
+    <div class="br"><span>Vişne</span><div class="tr"><i style="--w:70%;--dl:.8s"></i><em>%35</em></div></div>
+    <div class="br"><span>Çilek</span><div class="tr"><i style="--w:80%;--dl:1.2s"></i><em>%40</em></div></div>
+    <div class="br"><span>Elma</span><div class="tr"><i style="--w:100%;--dl:1.6s;background:#8DBE3A"></i><em>%50</em></div></div>
+  </div>
+  <div class="hand in" data-t="2.4">en az meyve oranı</div>
+</section>
+
+<section class="scene" data-slide="4" data-in="Z" data-cam="push">
+  <div class="mid in" data-t="0">Ürün adıyla <span class="hl">aynı yerde</span></div>
+  <svg class="draw" width="620" height="300" viewBox="0 0 620 300"><rect x="20" y="20" width="580" height="260" rx="26" fill="#fff" stroke="#22303C" stroke-width="8"/><text x="310" y="120" font-size="64" font-weight="800" text-anchor="middle" fill="#22303C" font-family="DejaVu Sans">ELMA NEKTARI</text><circle cx="310" cy="206" r="0" fill="none"/><rect x="20" y="150" width="580" height="80" rx="40" fill="none" stroke="#E0452B" stroke-width="8" style="--dl:.5s"/><text x="310" y="204" font-size="36" font-weight="800" text-anchor="middle" fill="#E0452B" font-family="DejaVu Sans">meyve oranı en az %50</text></svg>
+  <div class="hand pop" data-t="1.8" style="color:var(--red)">yazmıyorsa şüphelen</div>
+</section>
+
+<section class="scene" data-slide="5" data-in="D" data-cam="pan">
+  <div class="tag g slideL" data-t=".2" style="font-size:60px">%100 meyve suyu → meyve suyunda</div>
+  <div class="tag r slideR" data-t="1.0" style="font-size:60px;position:relative">%100 meyve suyu → nektarda <svg class="draw" style="position:absolute;left:-10px;top:-20px" width="800" height="130" viewBox="0 0 800 130"><line x1="10" y1="10" x2="790" y2="120" stroke="#E0452B" stroke-width="12" stroke-linecap="round" style="--dl:1.6s"/></svg></div>
+  <div class="hand in" data-t="2.2">nektarda olmaz</div>
+</section>
+
+<section class="scene" data-slide="6" data-in="L" data-cam="push">
+  <div class="big in" data-t="0">Kutuyu <span class="hl">çevir</span></div>
+  <svg class="wob" width="260" height="260" viewBox="0 0 260 260"><g class="draw"><circle cx="110" cy="110" r="70" fill="none" stroke="#22303C" stroke-width="14"/><line x1="162" y1="162" x2="230" y2="230" stroke="#22303C" stroke-width="18" stroke-linecap="round" style="--dl:.5s"/></g></svg>
+  <div class="chk"><div class="in" data-t=".8"><span style="color:var(--green)">✔</span> Meyve suyu mu, nektar mı?</div><div class="in" data-t="1.4"><span style="color:var(--green)">✔</span> Meyve oranı yazıyor mu?</div></div>
+</section>
+
+<section class="scene" data-slide="7" data-in="Z" data-cam="pull">
+  <div class="big in" data-t="0">Evdeki kutuda <span class="hl">ne yazıyor?</span></div>
+  <div class="row"><div class="tag pop" data-t=".8">Yorumlara yaz</div><div class="tag g pop" data-t="1.2">Kaydet</div></div>
+</section>
+</body></html>

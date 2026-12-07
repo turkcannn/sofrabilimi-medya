@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@500;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F4EFE3;--ink:#1B1B1B;--red:#C8341E;--grey:#6B675E;--gold:#E8B12A}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--paper);color:var(--ink);font-family:Poppins,"DejaVu Sans",sans-serif}
+body:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.025) 0 2px,transparent 2px 6px)}
+.mast{position:absolute;top:90px;left:70px;right:70px;border-top:6px solid var(--ink);border-bottom:2px solid var(--ink);padding:14px 0;display:flex;justify-content:space-between;font-weight:700;font-size:30px;letter-spacing:.1em}
+.mast b{font-family:"DM Serif Display","DejaVu Serif",serif;font-size:42px;letter-spacing:0;font-weight:400}
+.scene{inset:260px 70px 470px;display:flex;flex-direction:column;justify-content:center;gap:34px}
+.head{font-family:"DM Serif Display","DejaVu Serif",serif;font-size:112px;line-height:1.04}
+.head2{font-family:"DM Serif Display","DejaVu Serif",serif;font-size:84px;line-height:1.06}
+.body{font-size:50px;line-height:1.3;font-weight:500}
+.note{font-family:Caveat,"DejaVu Sans",cursive;font-size:76px;color:var(--red);transform:rotate(-3deg)}
+.rule{height:5px;background:var(--ink);transform-origin:left;animation:rule .6s ease-out both}
+@keyframes rule{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.stamp{align-self:flex-start;font-weight:800;font-size:88px;color:var(--red);border:10px solid var(--red);padding:6px 36px;border-radius:12px;transform:rotate(-6deg);letter-spacing:.04em}
+.stamp.ok{color:#2E6B2E;border-color:#2E6B2E}
+.mark{background:linear-gradient(transparent 55%,var(--gold) 55%)}
+.cross{position:relative;display:inline-block}
+.cross:after{content:"";position:absolute;left:-8px;right:-8px;top:50%;height:12px;background:var(--red);transform-origin:left;transform:scaleX(0);animation:cr .5s ease-out both;animation-delay:var(--dl,1s)}
+@keyframes cr{to{transform:scaleX(1)}}
+.row2{display:flex;gap:30px;align-items:center}
+.card{flex:1;border:6px solid var(--ink);background:#fff;padding:26px;font-size:44px;font-weight:700;line-height:1.2;text-align:center}
+.card b{display:block;font-family:"DM Serif Display",serif;font-size:76px;font-weight:400}
+.bars{display:flex;flex-direction:column;gap:22px}
+.brow{display:grid;grid-template-columns:330px 1fr;white-space:nowrap;align-items:center;gap:20px;font-size:44px;font-weight:700}
+.trk{height:70px;background:#E4DDCB;position:relative;border:4px solid var(--ink)}
+.trk i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--ink);animation:fillw 2.4s cubic-bezier(.3,.8,.3,1) both}
+.trk i.r{background:var(--red)}
+@keyframes fillw{to{width:var(--w)}}
+.trk em{text-shadow:none;position:absolute;right:10px;top:50%;transform:translateY(-50%);font-style:normal;font-size:40px;font-weight:800;color:var(--ink);z-index:2}
+.goal{position:absolute;left:30%;top:-14px;bottom:-14px;width:6px;background:var(--gold)}
+.cover{background:#3E2415;color:#FFF3E0;gap:28px;padding:0 70px;overflow:hidden}
+.cover:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,rgba(245,166,35,.38),transparent 62%)}
+.cover>*{position:relative}
+.cover .seri{font:700 34px "DejaVu Sans Mono",monospace;letter-spacing:.1em;color:#F5A623}
+.cover .claim{font-weight:800;font-size:104px;line-height:1.14;letter-spacing:-.02em}
+.cover .claim b{position:relative;display:inline-block}
+.cover .claim b:after{content:"";position:absolute;left:-14px;right:-14px;top:50%;height:14px;background:#E03E1A;border-radius:7px;transform:rotate(-2deg)}
+.cover .st{font-weight:800;font-size:66px;color:#3E2415;background:#F5A623;padding:20px 44px;border-radius:16px;transform:rotate(-4deg)}
+.steam{transform-origin:50% 100%;animation:stm 1.8s ease-in-out infinite alternate both}
+@keyframes stm{from{transform:translateY(0) scaleY(1);opacity:.9}to{transform:translateY(-20px) scaleY(1.15);opacity:.4}}
+</style></head><body>
+<div class="mast"><span>SOFRA BİLİMİ</span><b>Doğru Bilinen Yanlış</b><span>@sofrabilimi</span></div>
+
+<section class="cover">
+  <div class="seri">DOĞRU BİLİNEN YANLIŞ</div>
+  <svg width="420" height="360" viewBox="0 0 420 360"><g fill="none" stroke="#FFF3E0" stroke-width="10" stroke-linecap="round" opacity=".8"><path d="M150 70c-18 28 18 40 0 70M210 50c-18 28 18 40 0 70M270 70c-18 28 18 40 0 70"/></g><path d="M100 220c0-70 50-100 110-100s110 30 110 100z" fill="#FFF3E0"/><rect x="60" y="214" width="300" height="26" rx="13" fill="#1B1B1B"/><path d="M80 240h260l-20 100H100z" fill="#E03E1A"/><rect x="20" y="226" width="60" height="16" rx="8" fill="#1B1B1B"/><rect x="340" y="226" width="60" height="16" rx="8" fill="#1B1B1B"/></svg>
+  <div class="claim"><b>PİLAV BİR KEZ</b><br><b>ISITILIR</b></div>
+  <div class="st">ASIL SORUN: BEKLEMEK</div>
+</section>
+
+<section class="scene" data-slide="1" data-in="D" data-cam="push">
+  <div class="body fade in" data-t="0">Herkesin bildiği:</div>
+  <div class="head in" data-t=".3">“Pilav bir kez ısıtılır, ikincisinde <span class="mark">hasta eder</span>”</div>
+  <div class="rule" data-t=".2"></div>
+  <div style="display:flex;align-items:flex-end;gap:30px"><svg class="steam" width="200" height="220" viewBox="0 0 200 220"><g fill="none" stroke="#6B675E" stroke-width="10" stroke-linecap="round"><path d="M60 20c-18 28 18 40 0 70M110 10c-18 28 18 40 0 70M160 20c-18 28 18 40 0 70"/></g></svg><div class="note pop" data-t="1.6">Gerçekten öyle mi?</div></div>
+</section>
+
+<section class="scene" data-slide="2" data-in="R" data-cam="pan">
+  <div class="head2 slideR" data-t="0">Akla gelen ilk şüpheli:</div>
+  <div class="head2 zoom" data-t=".5"><span class="mark">ısıtmak</span></div>
+  <div class="row2">
+    <div class="card drop" data-t="1.0">Akşam<b>tencerede</b>kalır</div>
+    <div class="card drop" data-t="1.6">Ertesi gün<b>ısıtılır</b>yenir</div>
+  </div>
+</section>
+
+<section class="scene" data-slide="3" data-in="L" data-cam="pull">
+  <div class="head2 in" data-t="0">Sorun ısıtmak değil, <span class="mark">bekletmek</span></div>
+  <div class="rule" data-t=".3"></div>
+  <div class="row2">
+    <div class="card pop" data-t=".8"><svg width="150" height="130" viewBox="0 0 150 130"><circle cx="40" cy="70" r="14" fill="#C8341E" class="pulse"/><circle cx="85" cy="40" r="10" fill="#C8341E" class="pulse"/><circle cx="105" cy="90" r="16" fill="#C8341E" class="pulse"/><circle cx="60" cy="105" r="9" fill="#C8341E" class="pulse"/></svg><br>Ilık pilav</div>
+    <div class="body in" data-t="1.4" style="flex:1.2">Bekledikçe bakteri <b>çoğalır</b></div>
+  </div>
+</section>
+
+<section class="scene" data-slide="4" data-in="Z" data-cam="push">
+  <div class="body in" data-t="0">Büyük mutfakta soğuma süresi</div>
+  <div class="bars">
+    <div class="brow"><span>Dolap, 10 cm</span><div class="trk"><i style="--w:62%;animation-delay:.3s"></i><em>13 saat</em></div></div>
+    <div class="brow"><span>Dolap, 5 cm</span><div class="trk"><i style="--w:48%;animation-delay:.8s"></i><em>10 saat</em></div></div>
+    <div class="brow"><span>Hedef</span><div class="trk"><i class="r" style="--w:23%;animation-delay:1.3s"></i><em>4 saat</em></div></div>
+  </div>
+  <div class="note in" data-t="2.6">buzdolabı bile geç kaldı</div>
+</section>
+
+<section class="scene" data-slide="5" data-in="U" data-cam="pan">
+  <div class="stamp shake" data-t=".3" style="font-size:80px">YANLIŞ</div>
+  <div class="body in" data-t=".7">“Bir kez ısıtılır, ikincisi hasta eder”</div>
+  <div class="stamp ok pop" data-t="1.6" style="font-size:80px">DOĞRU</div>
+  <div class="body in" data-t="2.0"><b>Risk, pilav ılıkken bekledikçe artar.</b></div>
+</section>
+
+<section class="scene" data-slide="6" data-in="R" data-cam="pull">
+  <div class="head2 in" data-t="0">Pilavı tencerede <span class="cross" style="--dl:.6s">sabaha</span> bırakma</div>
+  <div class="rule" data-t=".2"></div>
+  <div class="row2">
+    <div class="card slideL" data-t=".9"><svg width="170" height="60" viewBox="0 0 170 60"><path d="M10 20h150l-14 32H24z" fill="#1B1B1B"/><path d="M30 14c40-14 100-14 110 0z" fill="#fff" stroke="#1B1B1B" stroke-width="5"/></svg><br>Geniş, yassı kap</div>
+    <div class="card slideR" data-t="1.4"><b>2</b>saatte dolaba</div>
+  </div>
+</section>
+
+<section class="scene" data-slide="7" data-in="Z" data-cam="push">
+  <div class="head in" data-t="0">Sen de böyle mi biliyordun?</div>
+  <div class="note pop" data-t=".9">Yorumda tartışalım ↓</div>
+  <div class="stamp ok pulse" data-t="1.4" style="font-size:70px">KAYDET</div>
+</section>
+</body></html>
