@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@500;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<!-- TEMA: GAZETE MANŞETİ — kirli beyaz gazete kağıdı, siyah mürekkep, serif manşet, kırmızı DOĞRU/YANLIŞ damgası. Örnek; yayınlanmaz. -->
+<style>
+:root{--paper:#F4EFE3;--ink:#1B1B1B;--red:#C8341E;--grey:#6B675E;--gold:#E8B12A}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--paper);color:var(--ink);font-family:Poppins,"DejaVu Sans",sans-serif}
+body:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.025) 0 2px,transparent 2px 6px)}
+.mast{position:absolute;top:90px;left:70px;right:70px;border-top:6px solid var(--ink);border-bottom:2px solid var(--ink);padding:14px 0;display:flex;justify-content:space-between;font-weight:700;font-size:30px;letter-spacing:.12em}
+.mast b{font-family:"DM Serif Display",serif;font-size:46px;letter-spacing:0;font-weight:400}
+.scene{inset:260px 70px 470px;display:flex;flex-direction:column;justify-content:center;gap:36px}
+.head{font-family:"DM Serif Display",Georgia,serif;font-size:118px;line-height:1.02}
+.head2{font-family:"DM Serif Display",Georgia,serif;font-size:84px;line-height:1.05}
+.body{font-size:50px;line-height:1.35;font-weight:500}
+.rule{height:4px;background:var(--ink);transform-origin:left;animation:rule .6s ease-out both}
+@keyframes rule{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.type{overflow:hidden;white-space:nowrap;width:0;animation:type 1.2s steps(28) both}
+@keyframes type{to{width:100%}}
+.fade{opacity:0;animation:fade .7s ease-out both}
+@keyframes fade{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+.stamp{align-self:center;font-family:Poppins,sans-serif;font-weight:800;font-size:150px;letter-spacing:.06em;color:var(--red);border:16px solid var(--red);border-radius:24px;padding:0 50px;transform:rotate(-10deg);opacity:0;animation:stamp .45s cubic-bezier(.3,1.8,.5,1) both}
+.stamp.ok{color:#1E7A3A;border-color:#1E7A3A}
+@keyframes stamp{from{opacity:0;transform:rotate(-10deg) scale(2.6)}to{opacity:.92;transform:rotate(-10deg) scale(1)}}
+.note{font-family:Caveat,cursive;font-size:76px;color:var(--red);opacity:0;animation:fade .6s ease-out both}
+.jar{align-self:center}
+.jar .crys{opacity:0;animation:fade 1.6s ease-in both}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.col{border-top:4px solid var(--ink);padding-top:18px;font-size:44px;line-height:1.3;opacity:0;animation:fade .6s ease-out both}
+.col b{display:block;font-family:"DM Serif Display",serif;font-size:62px;font-weight:400;margin-bottom:8px}
+.counter{font-family:"DM Serif Display",serif;font-size:220px;line-height:1}
+.mark{background:linear-gradient(var(--gold),var(--gold)) no-repeat 0 85%/0% 38%;animation:mark .8s ease-out both}
+@keyframes mark{to{background-size:100% 38%}}
+#sb-sub span{background:var(--ink)!important;color:var(--paper)}
+#sb-prog{background:var(--red)!important}
+</style></head><body>
+<style>
+.cover{background:#3E2415}
+.cover:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 42%,rgba(245,166,35,.38),transparent 62%)}
+.cover>*{position:relative}
+.cover .sr{font-family:Poppins,"DejaVu Sans",sans-serif;font-weight:700;font-size:32px;letter-spacing:.12em;color:#3E2415;background:#F5A623;padding:12px 28px;border-radius:999px}
+.cover .claim{font-family:"DM Serif Display",Georgia,serif;font-size:112px;line-height:1.08;color:#FFF3E0;text-align:center}
+.cover .claim s{text-decoration-color:#E03E1A;text-decoration-thickness:12px}
+.cover .st{font-weight:800;font-size:90px;color:#FFF3E0;background:#C8341E;padding:10px 44px;border-radius:16px;transform:rotate(-5deg);letter-spacing:.05em}
+.wave{animation:wv 1.2s linear infinite both}
+@keyframes wv{to{stroke-dashoffset:-60}}
+.bigcount{font-family:"DM Serif Display",serif;font-size:210px;line-height:1}
+.barrow{display:grid;grid-template-columns:210px 1fr;gap:20px;align-items:center;font-size:44px;font-weight:700}
+.barrow .t{height:80px;background:rgba(0,0,0,.08);border-radius:10px;overflow:hidden}
+.barrow .f{height:100%;width:0;display:flex;align-items:center;gap:14px;white-space:nowrap;padding-left:20px;color:#fff;font-size:42px;animation:wd 1.6s cubic-bezier(.3,.9,.3,1) both}
+@keyframes wd{to{width:var(--w)}}
+</style>
+<section class="cover">
+  <div class="sr">DOĞRU BİLİNEN YANLIŞ</div>
+  <svg width="420" height="380" viewBox="0 0 220 200"><rect x="14" y="30" width="192" height="140" rx="18" fill="#E8DFCB"/><rect x="30" y="46" width="118" height="108" rx="10" fill="#1B1B1B"/><circle cx="89" cy="100" r="30" fill="#F5A623"/><path d="M70 100 h38 M89 80 v40" stroke="#3E2415" stroke-width="6"/><circle cx="176" cy="62" r="11" fill="#C8341E"/><circle cx="176" cy="100" r="11" fill="#8A8372"/><rect x="162" y="130" width="28" height="12" rx="6" fill="#8A8372"/></svg>
+  <div class="claim"><s>RADYASYON</s><br>KALIR</div>
+  <div class="st">DOĞRU MU?</div>
+</section>
+
+<div class="mast"><span>SOFRA BİLİMİ</span><b>Doğru Bilinen Yanlış</b><span>@sofrabilimi</span></div>
+
+<section class="scene" data-slide="1" data-in="D" data-cam="push">
+  <div class="note" data-t=".2">hepimiz böyle biliriz</div>
+  <div class="head"><span class="fade" data-t=".6">“Mikrodalgada</span><br><span class="fade" data-t=".9">radyasyon kalır”</span></div>
+  <div class="stamp" data-t="1.9" style="font-size:110px;margin-top:90px">DOĞRU MU?</div>
+</section>
+
+<section class="scene" data-slide="2" data-in="L" data-cam="pan">
+  <div class="head2 fade" data-t="0">Yemekteki suyu titreştirir</div>
+  <svg class="jar fade" data-t=".4" width="900" height="220" viewBox="0 0 900 220"><path class="wave" d="M20 110 Q80 20 140 110 T260 110 T380 110 T500 110 T620 110 T740 110 T860 110" fill="none" stroke="#C8341E" stroke-width="14" stroke-dasharray="30 30" stroke-linecap="round"/></svg>
+  <div class="body fade" data-t="1.2">Ve yemek ısınır.</div>
+</section>
+
+<section class="scene" data-slide="3" data-in="R" data-cam="pull">
+  <div class="rule" data-t="0"></div>
+  <div class="head2 fade" data-t=".3">Fırın kapanınca<br>dalga da biter</div>
+  <div class="stamp ok" data-t="1.4" style="font-size:96px">RADYASYON KALMAZ</div>
+</section>
+
+<section class="scene" data-slide="4" data-in="Z" data-cam="push">
+  <div class="body fade" data-t="0" style="font-weight:700">Brokolinin yeşil rengi azaldı</div>
+  <div class="barrow fade" data-t=".3"><div>Fırın</div><div class="t"><div class="f" data-t=".3" style="--w:68%;background:#C8341E">yüzde <span class="count" data-to="68" data-t=".3" data-dur="1.4">0</span></div></div></div>
+  <div class="barrow fade" data-t=".6"><div>Mikro-<br>dalga</div><div class="t"><div class="f" data-t="1.2" style="--w:26%;background:#1E7A3A">yüzde <span class="count" data-to="26" data-t="1.2" data-dur="1.2">0</span></div></div></div>
+</section>
+
+<section class="scene" data-slide="5" data-in="U" data-cam="pan">
+  <div class="head2 fade" data-t="0">C vitamini</div>
+  <div class="cols">
+    <div class="col" data-t=".5"><b style="color:#1E7A3A">En iyi</b>mikrodalga</div>
+    <div class="col" data-t="1.1"><b style="color:#C8341E">En az</b>kaynatma</div>
+  </div>
+  <div class="note" data-t="1.9">çoğu zaman</div>
+</section>
+
+<section class="scene" data-slide="6" data-in="L" data-cam="pull">
+  <div class="head2 fade" data-t="0"><span class="mark" data-t=".3">Her zaman</span><br>daha iyi değil</div>
+  <div class="cols">
+    <div class="col" data-t="1"><b>Kısa süre</b>besin korunur</div>
+    <div class="col" data-t="1.5"><b>Az su</b>besin korunur</div>
+  </div>
+</section>
+
+<section class="scene" data-slide="7" data-in="D" data-cam="push">
+  <div class="note" data-t="0">sen de böyle mi biliyordun?</div>
+  <div class="head"><span class="fade" data-t=".5">Yorumda</span><br><span class="fade" data-t=".9">tartışalım</span></div>
+  <div class="rule" data-t="1.4"></div>
+</section>
+</body></html>
