@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1F2A44;--blue:#B9D8F0;--hl:#FFE94A;--red:#D8341F;--green:#2E8B4A}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#FFFFFF;font-family:Poppins,"DejaVu Sans",sans-serif;color:var(--ink)}
+body:before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--blue) 2px,transparent 2px),linear-gradient(90deg,var(--blue) 2px,transparent 2px);background-size:60px 60px}
+.top{position:absolute;top:110px;left:70px;right:70px;display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:38px;z-index:5}
+.top .s{font-family:Caveat,"DejaVu Sans",cursive;font-size:60px;color:var(--red)}
+.scene{inset:260px 70px 470px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:34px;text-align:center}
+.h{font-weight:800;font-size:100px;line-height:1.08}
+.h2{font-weight:800;font-size:76px;line-height:1.1}
+.note{font-family:Caveat,"DejaVu Sans",cursive;font-size:84px;color:var(--red);line-height:1}
+.mk{background:linear-gradient(var(--hl),var(--hl)) no-repeat 0 88%/0% 46%;animation:mk .8s ease-out both}
+@keyframes mk{to{background-size:100% 46%}}
+.draw path,.draw circle,.draw line{stroke-dasharray:1200;stroke-dashoffset:1200;animation:dr 1.1s ease-out both}
+@keyframes dr{to{stroke-dashoffset:0}}
+.box{border:6px solid var(--ink);border-radius:18px;background:#fff;padding:16px 30px;font-weight:800;font-size:54px;position:relative}
+.strike{position:absolute;left:-10px;top:50%;height:10px;width:0;background:var(--red);border-radius:6px;transform:rotate(-2deg);animation:sw .5s ease-out both}
+@keyframes sw{to{width:calc(100% + 20px)}}
+.row{display:flex;gap:28px;align-items:center}
+.card{border:6px solid var(--ink);border-radius:26px;padding:26px 34px;background:#fff;font-weight:600;font-size:48px;text-align:left;width:100%}
+.card b{font-weight:800}
+.card.g{background:#DDF3D0}.card.o{background:#FFD9CC}
+.rise{animation:ri 1.4s ease-out both}
+@keyframes ri{from{height:0}to{height:var(--h)}}
+#sb-sub span{background:var(--ink)!important;color:#fff}
+#sb-prog{background:var(--red)!important}
+/* KAPAK */
+.cover{background:#3E2415;color:#FFF3E0;gap:26px;padding:0 70px;justify-content:center}
+.cover:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 48%,rgba(245,166,35,.4),transparent 62%)}
+.cover>*{position:relative}
+.cover .seri{font-weight:800;font-size:34px;letter-spacing:.12em;color:#3E2415;background:#F5A623;padding:14px 34px;border-radius:999px}
+.cover .big{font-weight:800;font-size:116px;line-height:1.08;color:#FFF3E0}
+.cover .big em{font-style:normal;color:#F5A623}
+.cover .tail{font-weight:800;font-size:84px;color:#FFC94A}
+</style></head><body>
+<section class="cover">
+  <div class="seri">ETİKET ŞAŞIRTMACASI</div>
+  <svg width="420" height="400" viewBox="0 0 420 400">
+    <g transform="rotate(-6 210 200)">
+      <path d="M70 60 L350 60 L350 360 L70 360 Z" fill="#FFF3E0"/>
+      <path d="M70 60 L350 60 L350 140 L70 140 Z" fill="#D2552F"/>
+      <text x="210" y="118" text-anchor="middle" font-family="Poppins,DejaVu Sans" font-weight="800" font-size="46" fill="#FFF3E0">ÇITIRNAZ</text>
+      <rect x="100" y="170" width="220" height="90" rx="14" fill="#3E2415"/>
+      <text x="210" y="212" text-anchor="middle" font-family="Poppins,DejaVu Sans" font-weight="800" font-size="32" fill="#FFC94A">PALM YAĞI</text>
+      <text x="210" y="248" text-anchor="middle" font-family="Poppins,DejaVu Sans" font-weight="800" font-size="32" fill="#FFC94A">İÇERMEZ</text>
+      <circle cx="150" cy="310" r="30" fill="#E8A33A"/><circle cx="215" cy="318" r="30" fill="#E8A33A"/><circle cx="280" cy="310" r="30" fill="#E8A33A"/>
+    </g>
+  </svg>
+  <div class="big">“İÇERMEZ” yazıyor,<br><em>ama…</em></div>
+</section>
+
+<div class="top"><span>@sofrabilimi</span><span class="s">etiket şaşırtmacası</span></div>
+
+<section class="scene" data-slide="1" data-in="U" data-cam="push">
+  <div class="note in" data-t="0">paketin önünde yazıyor:</div>
+  <div class="box pop" data-t=".3" style="font-size:80px;transform:rotate(-3deg)">Palm yağı içermez
+    <svg class="draw" style="position:absolute;left:-30px;top:-30px" width="760" height="200" viewBox="0 0 760 200"><path data-t="1.2" d="M20 110 C20 20 700 10 730 90 C750 170 100 190 30 130" fill="none" stroke="#D8341F" stroke-width="10" stroke-linecap="round"/></svg>
+  </div>
+  <div class="h in" data-t="1.4">Kurala uygun mu?</div>
+</section>
+
+<section class="scene" data-slide="2" data-in="L" data-cam="pan">
+  <div class="h2 in" data-t="0">Bakanlığın etiket kılavuzu:</div>
+  <svg width="300" height="300" viewBox="0 0 300 300" class="draw"><circle data-t=".5" cx="150" cy="150" r="120" fill="none" stroke="#D8341F" stroke-width="18"/><line data-t=".9" x1="65" y1="235" x2="235" y2="65" stroke="#D8341F" stroke-width="18" stroke-linecap="round"/></svg>
+  <div class="h pop" data-t="1.3"><span class="mk" data-t="1.6">hayır</span></div>
+</section>
+
+<section class="scene" data-slide="3" data-in="Z" data-cam="pull">
+  <div class="box slideL" data-t=".1">Palm yağı içermez<span class="strike" data-t=".7"></span></div>
+  <div class="box slideR" data-t=".9">Yapay renklendirici içermez<span class="strike" data-t="1.5"></span></div>
+  <div class="box slideL" data-t="1.7">%100 katkısız<span class="strike" data-t="2.3"></span></div>
+  <div class="note drop" data-t="2.6">hiçbirine izin yok</div>
+</section>
+
+<section class="scene" data-slide="4" data-in="R" data-cam="push">
+  <div class="card o in" data-t="0"><b>Yanlış:</b> ne yok</div>
+  <svg width="120" height="130" viewBox="0 0 120 130" class="draw"><path data-t=".6" d="M60 5 L60 110 M20 70 L60 118 L100 70" fill="none" stroke="#1F2A44" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div class="card g flyUp" data-t="1.1"><b>Doğru:</b> ne kullanıldı<br><span class="mk" data-t="1.9">“Pancar şekeri kullanılmıştır.”</span></div>
+</section>
+
+<section class="scene" data-slide="5" data-in="D" data-cam="pan">
+  <div class="h2 in" data-t="0">“Yok” sana neyi söylemez?</div>
+  <div class="row" style="align-items:flex-end;gap:60px;height:430px">
+    <div style="text-align:center"><div class="rise" data-t=".6" style="--h:150px;width:200px;background:#FFD9CC;border:6px solid var(--ink);border-radius:14px 14px 0 0"></div><div style="font-weight:800;font-size:44px;margin-top:10px">yerine ne?</div></div>
+    <div style="text-align:center"><div class="rise" data-t=".9" style="--h:150px;width:200px;background:#FFD9CC;border:6px solid var(--ink);border-radius:14px 14px 0 0"></div><div style="font-weight:800;font-size:44px;margin-top:10px">kalite?</div></div>
+  </div>
+  <div class="note pop" data-t="1.6">hiçbiri yazmıyor</div>
+</section>
+
+<section class="scene" data-slide="6" data-in="U" data-cam="pull">
+  <div class="card g slideL" data-t="0"><b>Alışverişte:</b><br>içindekiler listesine bak</div>
+  <div class="card slideR" data-t="1.1"><b>Etiketi yazıyorsan:</b><br>kullandığın malzemeyi yaz</div>
+  <svg width="260" height="120" viewBox="0 0 260 120" class="draw"><path data-t="2" d="M20 70 L90 100 L240 20" fill="none" stroke="#2E8B4A" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</section>
+
+<section class="scene" data-slide="7" data-in="Z" data-cam="push">
+  <div class="h in" data-t="0">Rafta en çok hangi <span class="mk" data-t=".7">“içermez”</span> yazısı?</div>
+  <div class="note bob pop" data-t="1.2">yorumlara yaz ↓</div>
+</section>
+</body></html>
