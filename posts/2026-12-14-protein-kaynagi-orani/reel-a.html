@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<!-- TEMA: LAB EKRANI (protein oranı). Kapak sıcak krem. -->
+<style>
+:root{--bg:#0E1A2B;--aqua:#2EC4B6;--amber:#F5B700;--coral:#FF5E3A;--ink:#EAF6F5;--dim:#7FA3B5;--lime:#C5D93A}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);color:var(--ink);font-family:Poppins,"DejaVu Sans",sans-serif}
+body:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(46,196,182,.08) 1px,transparent 1px) 0 0/100% 60px,linear-gradient(90deg,rgba(46,196,182,.08) 1px,transparent 1px) 0 0/60px 100%}
+.band{position:absolute;top:96px;left:70px;right:70px;display:flex;justify-content:space-between;font-family:"IBM Plex Mono","DejaVu Sans Mono",monospace;font-size:28px;font-weight:600;letter-spacing:.1em;color:var(--aqua);border-bottom:2px solid rgba(46,196,182,.35);padding-bottom:16px}
+.band b{color:var(--amber)}
+.scene{inset:270px 70px 470px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:36px}
+.big{font-weight:800;font-size:96px;line-height:1.05;text-align:center;letter-spacing:-.02em}
+.mid{font-weight:700;font-size:56px;line-height:1.2;text-align:center}
+.mono{font-family:"IBM Plex Mono","DejaVu Sans Mono",monospace}
+.aq{color:var(--aqua)} .am{color:var(--amber)} .co{color:var(--coral)} .li{color:var(--lime)}
+.panel{border:3px solid rgba(46,196,182,.5);border-radius:28px;padding:30px 38px;background:rgba(19,38,60,.8);width:100%}
+.lbl{font-family:"IBM Plex Mono","DejaVu Sans Mono",monospace;font-size:26px;letter-spacing:.14em;color:var(--dim)}
+.scan{position:absolute;left:0;right:0;height:4px;background:linear-gradient(90deg,transparent,var(--aqua),transparent);box-shadow:0 0 28px var(--aqua);animation:scan 2.6s ease-in-out infinite alternate both}
+@keyframes scan{from{top:8%}to{top:70%}}
+.blink{animation:blink 1.1s steps(2) infinite both}
+@keyframes blink{50%{opacity:.25}}
+.gauge{width:100%;height:70px;border-radius:14px;background:rgba(127,163,181,.2);position:relative;overflow:hidden}
+.gauge .f{position:absolute;left:0;top:0;bottom:0;width:0;animation:gw 1.6s cubic-bezier(.3,.9,.3,1) both}
+@keyframes gw{to{width:var(--w)}}
+.tick{position:absolute;top:-14px;bottom:-14px;width:6px;background:#fff}
+.verdict{font-family:"IBM Plex Mono","DejaVu Sans Mono",monospace;font-weight:700;font-size:48px;padding:20px 40px;border-radius:18px}
+.eq{display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:center;font-family:"IBM Plex Mono","DejaVu Sans Mono",monospace;font-weight:700;font-size:56px}
+.eq span.t{padding:16px 24px;border-radius:16px;border:3px solid var(--aqua);color:var(--aqua)}
+#sb-sub span{background:rgba(7,19,31,.85)!important;border:2px solid rgba(46,196,182,.4)}
+#sb-prog{background:var(--aqua)!important}
+.cover{background:#F3E1BC;color:#3E2415}
+.cover:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 42%,rgba(245,166,35,.45),transparent 62%)}
+.cover>*{position:relative}
+.cover .seri{font-family:"IBM Plex Mono","DejaVu Sans Mono",monospace;font-weight:700;font-size:34px;letter-spacing:.12em;color:#F3E1BC;background:#3E2415;padding:14px 32px;border-radius:999px}
+.cover .num{font-weight:800;font-size:250px;line-height:.9;letter-spacing:-.04em;color:#3E2415}
+.cover .num small{font-size:120px}
+.cover .claim{font-weight:800;font-size:84px;line-height:1.1;text-align:center}
+.cover .stamp{font-family:"IBM Plex Mono","DejaVu Sans Mono",monospace;font-weight:700;font-size:76px;color:#fff;background:#D2552F;padding:20px 50px;border-radius:18px;transform:rotate(-5deg);box-shadow:0 18px 44px rgba(210,85,47,.45)}
+</style></head><body>
+
+<section class="cover">
+  <div class="seri">ETİKET ŞAŞIRTMACASI</div>
+  <svg width="520" height="250" viewBox="0 0 520 250">
+    <rect x="20" y="50" width="480" height="150" rx="34" fill="#8A4B22" stroke="#3E2415" stroke-width="10"/>
+    <rect x="20" y="50" width="480" height="40" rx="20" fill="#F5B700"/>
+    <g fill="#C98A4B"><circle cx="110" cy="150" r="20"/><circle cx="200" cy="138" r="17"/><circle cx="310" cy="156" r="20"/><circle cx="410" cy="140" r="17"/></g>
+    <text x="260" y="182" text-anchor="middle" font-family="Poppins,DejaVu Sans" font-weight="800" font-size="40" fill="#FFF3E0">PROTEİN</text>
+  </svg>
+  <div class="num">10<small> g</small></div>
+  <div class="claim">protein var</div>
+  <div class="stamp">YAZAMAZ</div>
+</section>
+
+<div class="band"><span>@sofrabilimi</span><b>ETİKET ŞAŞIRTMACASI</b></div>
+
+<!-- 1 kanca: bar tarama -->
+<section class="scene" data-slide="1" data-in="D" data-cam="push">
+  <div class="scan"></div>
+  <div class="pop" data-t="0">
+    <svg width="460" height="200" viewBox="0 0 460 200"><rect x="14" y="40" width="432" height="130" rx="30" fill="#8A4B22" stroke="#2EC4B6" stroke-width="6"/><rect x="14" y="40" width="432" height="34" rx="17" fill="#F5B700"/><text x="230" y="140" text-anchor="middle" font-family="Poppins,DejaVu Sans" font-weight="800" font-size="40" fill="#FFF3E0">KURGUSAL BAR</text></svg>
+  </div>
+  <div class="mono am in" data-t=".4" style="font-size:150px;font-weight:700"><span class="count" data-to="10" data-t=".5" data-dur="1">0</span> g</div>
+  <div class="mid in" data-t=".9">protein</div>
+  <div class="verdict pop" data-t="1.9" style="background:var(--coral);color:#fff">"PROTEİN KAYNAĞI" ✕</div>
+</section>
+
+<!-- 2 bar vs ekmek -->
+<section class="scene" data-slide="2" data-in="L" data-cam="pan">
+  <div style="display:flex;gap:30px;width:100%;justify-content:center;align-items:flex-end">
+    <div class="panel slideL" data-t="0" style="width:46%;text-align:center"><div class="lbl">BAR</div><div class="big am" style="font-size:90px">10 g</div></div>
+    <div class="mono" style="font-size:70px;padding-bottom:40px">=</div>
+    <div class="panel slideR" data-t=".3" style="width:46%;text-align:center"><div class="lbl">EKMEK</div><div class="big am" style="font-size:90px">10 g</div></div>
+  </div>
+  <div class="mid zoom" data-t="1.3" style="font-size:96px" ><span class="co">ama...</span></div>
+  <div class="verdict pop" data-t="2.4" style="background:var(--aqua);color:#07131F">EKMEK YAZABİLİR</div>
+</section>
+
+<!-- 3 oran eşikleri -->
+<section class="scene" data-slide="3" data-in="Z" data-cam="pull">
+  <div class="big in" data-t="0"><s style="opacity:.5">gram</s> <span class="aq">ORAN</span></div>
+  <div class="panel in" data-t=".6">
+    <div class="lbl">KALORİNİN KAÇ %'Sİ PROTEİNDEN?</div>
+    <div class="gauge" style="margin-top:26px"><div class="f" data-t=".9" style="--w:12%;background:var(--amber)"></div><div class="tick" style="left:12%"></div></div>
+    <div class="mono am" style="font-size:54px;margin-top:20px">en az %<span class="count" data-to="12" data-t="1" data-dur="1.2">0</span> → protein kaynağı</div>
+  </div>
+</section>
+
+<!-- 4 formül -->
+<section class="scene" data-slide="4" data-in="R" data-cam="push">
+  <div class="lbl in" data-t="0">KENDİN HESAPLA · 100 g</div>
+  <div class="eq">
+    <span class="t drop" data-t=".2" style="color:var(--amber);border-color:var(--amber)">protein × 4</span>
+    <span class="pop" data-t=".9">÷</span>
+    <span class="t drop" data-t="1.3">kalori</span>
+    <span class="pop" data-t="2">× 100</span>
+  </div>
+  <div class="mono pulse" data-t="2.6" style="font-size:46px;color:var(--lime)">= protein oranı %</div>
+</section>
+
+<!-- 5 bar: %8,9 -->
+<section class="scene" data-slide="5" data-in="U" data-cam="pan">
+  <div class="mid in" data-t="0">Bar: 10 × 4 = 40 · 40 ÷ 450</div>
+  <div class="mono co" style="font-size:190px;font-weight:700;line-height:1"><span class="count" data-to="8.9" data-dec="1" data-t=".4" data-dur="1.6">0</span>%</div>
+  <div class="panel" style="padding:30px 38px"><div class="gauge"><div class="f" data-t=".4" style="--w:8.9%;background:var(--coral)"></div><div class="tick" style="left:12%"></div></div><div class="lbl" style="margin-top:14px">EŞİK: %12</div></div>
+  <div class="verdict shake" data-t="2.2" style="background:var(--coral);color:#fff">YETMİYOR</div>
+</section>
+
+<!-- 6 ekmek %16, yüksek protein %20 -->
+<section class="scene" data-slide="6" data-in="L" data-cam="push">
+  <div class="mid in" data-t="0">Ekmek: 10 × 4 = 40 · 40 ÷ 250</div>
+  <div class="mono li" style="font-size:170px;font-weight:700;line-height:1"><span class="count" data-to="16" data-t=".4" data-dur="1.4">0</span>%</div>
+  <div class="panel" style="padding:30px 38px"><div class="gauge"><div class="f" data-t=".4" style="--w:16%;background:var(--lime)"></div><div class="tick" style="left:12%"></div><div class="tick" style="left:20%;background:var(--amber)"></div></div><div class="lbl" style="margin-top:14px">%12 PROTEİN KAYNAĞI · <span class="am">%20 YÜKSEK PROTEİN</span></div></div>
+  <div class="verdict pop" data-t="2.4" style="background:var(--lime);color:#07131F">KAYNAK ✓ · YÜKSEK ✕</div>
+</section>
+
+<!-- 7 CTA -->
+<section class="scene" data-slide="7" data-in="Z" data-cam="pull">
+  <svg class="bob" width="300" height="230" viewBox="0 0 300 230"><rect x="40" y="20" width="220" height="190" rx="22" fill="#13263C" stroke="#2EC4B6" stroke-width="7"/><rect x="66" y="48" width="168" height="26" rx="8" fill="#2EC4B6"/><g fill="#7FA3B5"><rect x="66" y="96" width="168" height="12" rx="6"/><rect x="66" y="124" width="130" height="12" rx="6"/><rect x="66" y="152" width="150" height="12" rx="6"/></g></svg>
+  <div class="big in" data-t="0">Paketi çevir,<br><span class="aq">oranı hesapla</span></div>
+  <div style="display:flex;gap:24px"><div class="verdict pop" data-t="1.4" style="background:var(--aqua);color:#07131F;font-size:42px">Yorumlara yaz</div><div class="verdict pop" data-t="1.8" style="background:var(--amber);color:#07131F;font-size:42px">Kaydet</div></div>
+</section>
+</body></html>
