@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@500;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<!-- TEMA: GAZETE MANŞETİ (margarin); kapak koyu sıcak (mit serisi) -->
+<style>
+:root{--paper:#F4EFE3;--ink:#1B1B1B;--red:#C8341E;--grey:#6B675E;--gold:#E8B12A;--blue:#4FA8D8}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--paper);color:var(--ink);font-family:Poppins,"DejaVu Sans",sans-serif}
+body:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.025) 0 2px,transparent 2px 6px)}
+.mast{position:absolute;top:96px;left:70px;right:70px;border-top:6px solid var(--ink);border-bottom:2px solid var(--ink);padding:14px 0;display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:28px;letter-spacing:.1em}
+.mast b{font-family:"DM Serif Display",serif;font-size:42px;letter-spacing:0;font-weight:400}
+.scene{inset:270px 70px 470px;display:flex;flex-direction:column;justify-content:center;gap:34px}
+.head{font-family:"DM Serif Display",Georgia,serif;font-size:112px;line-height:1.04}
+.head2{font-family:"DM Serif Display",Georgia,serif;font-size:84px;line-height:1.06}
+.body{font-size:50px;line-height:1.3;font-weight:500}
+.rule{height:4px;background:var(--ink);transform-origin:left;animation:rule .6s ease-out both}
+@keyframes rule{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.stamp{align-self:center;font-weight:800;font-size:130px;letter-spacing:.06em;color:var(--red);border:14px solid var(--red);border-radius:24px;padding:0 44px;transform:rotate(-9deg);opacity:0;animation:stamp .45s cubic-bezier(.3,1.8,.5,1) both}
+.stamp.ok{color:#1E7A3A;border-color:#1E7A3A}
+@keyframes stamp{from{opacity:0;transform:rotate(-9deg) scale(2.6)}to{opacity:.92;transform:rotate(-9deg) scale(1)}}
+.note{font-family:Caveat,cursive;font-size:78px;color:var(--red)}
+.mark{background:linear-gradient(var(--gold),var(--gold)) no-repeat 0 85%/0% 38%;animation:mark .8s ease-out both}
+@keyframes mark{to{background-size:100% 38%}}
+.draw{stroke-dasharray:900;stroke-dashoffset:900;animation:dr 2s ease-out both}
+@keyframes dr{to{stroke-dashoffset:0}}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.card{border:5px solid var(--ink);border-radius:20px;padding:20px;text-align:center;background:#fffaf0}
+.card b{display:block;font-family:"DM Serif Display",serif;font-size:50px;font-weight:400;margin-top:8px}
+.bub{animation:fl 2s ease-in-out infinite alternate both}
+@keyframes fl{from{transform:translateY(0)}to{transform:translateY(-10px)}}
+.fillbar{height:64px;border:5px solid var(--ink);border-radius:14px;overflow:hidden;position:relative;background:#fffaf0}
+.fillbar i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--gold);animation:gw 1.6s cubic-bezier(.3,.9,.3,1) both}
+@keyframes gw{to{width:var(--w)}}
+#sb-sub span{background:var(--ink)!important;color:var(--paper)}
+#sb-prog{background:var(--red)!important}
+.cover{background:#3E2415;color:#FFF3E0;gap:34px}
+.cover:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 42%,rgba(245,166,35,.38),transparent 62%)}
+.cover>*{position:relative}
+.cover .seri{font-weight:700;font-size:34px;letter-spacing:.14em;color:#F5A623}
+.cover .claim{font-family:"DM Serif Display",Georgia,serif;font-size:130px;line-height:1.05;text-align:center}
+.cover .claim b{position:relative;display:inline-block;font-weight:400}
+.cover .claim b:after{content:"";position:absolute;left:-16px;right:-16px;top:52%;height:13px;background:#E03E1A;border-radius:6px;transform:rotate(-1.5deg)}
+.cover .st{font-weight:800;font-size:92px;color:#3E2415;background:#F5A623;padding:18px 54px;border-radius:18px;transform:rotate(-5deg);box-shadow:0 20px 54px rgba(245,166,35,.45)}
+</style></head><body>
+
+<section class="cover">
+  <div class="seri">DOĞRU BİLİNEN YANLIŞ</div>
+  <svg width="440" height="330" viewBox="0 0 440 330">
+    <rect x="40" y="110" width="360" height="190" rx="30" fill="#F5C13B" stroke="#FFF3E0" stroke-width="10"/>
+    <rect x="30" y="80" width="380" height="60" rx="18" fill="#E03E1A" stroke="#FFF3E0" stroke-width="10"/>
+    <text x="220" y="230" text-anchor="middle" font-family="DM Serif Display,Georgia,serif" font-size="78" fill="#3E2415">MARGARİN</text>
+    <ellipse cx="220" cy="272" rx="70" ry="10" fill="#C98A1B"/>
+  </svg>
+  <div class="claim"><b>MARGARİN</b><br><b>PLASTİKTİR</b></div>
+  <div class="st">YANLIŞ</div>
+</section>
+
+<div class="mast"><span>SOFRA BİLİMİ</span><b>Doğru Bilinen Yanlış</b><span>@sofrabilimi</span></div>
+
+<!-- 1 -->
+<section class="scene" data-slide="1" data-in="Z" data-cam="push">
+  <div class="body in" data-t="0">Hepimizin duyduğu mesaj:</div>
+  <div class="head in" data-t=".3">“Plastikten bir molekül <span class="mark" data-t="1.1">farklı</span>”</div>
+  <div class="rule" data-t=".2"></div>
+  <div class="note pop" data-t="1.9">Peki doğru mu?</div>
+</section>
+
+<!-- 2 -->
+<section class="scene" data-slide="2" data-in="L" data-cam="pan">
+  <div class="stamp" data-t="0">HAYIR</div>
+  <div class="body in" data-t=".7" style="text-align:center">Margarinin ağırlığı:</div>
+  <div class="fillbar in" data-t="1"><i data-t="1.1" style="--w:85%"></i></div>
+  <div class="head2 in" data-t="1.3" style="text-align:center">yüzde <span class="count" data-to="80" data-t="1.4" data-dur="1.4">0</span>-90 yağ</div>
+</section>
+
+<!-- 3 -->
+<section class="scene" data-slide="3" data-in="R" data-cam="pull">
+  <div class="cols">
+    <div class="card slideL" data-t="0">
+      <svg width="250" height="250" viewBox="0 0 250 250"><circle cx="125" cy="125" r="112" fill="#F5C13B" stroke="#1B1B1B" stroke-width="9"/><g class="bub" fill="#4FA8D8" stroke="#1B1B1B" stroke-width="3"><circle cx="85" cy="90" r="20"/><circle cx="160" cy="120" r="26"/><circle cx="105" cy="170" r="16"/><circle cx="170" cy="62" r="12"/><circle cx="62" cy="140" r="11"/></g></svg>
+      <b>Margarin</b><span style="font-size:34px">yağda su damlaları</span>
+    </div>
+    <div class="card slideR" data-t=".4">
+      <svg width="250" height="250" viewBox="0 0 250 250"><path class="draw" data-t=".9" d="M20 60 C80 20 120 100 170 60 S230 40 220 100 C190 150 40 120 40 170 S130 220 225 200" fill="none" stroke="#C8341E" stroke-width="12" stroke-linecap="round" stroke-dasharray="1 24"/><path class="draw" data-t=".9" d="M20 60 C80 20 120 100 170 60 S230 40 220 100 C190 150 40 120 40 170 S130 220 225 200" fill="none" stroke="#1B1B1B" stroke-width="4" stroke-linecap="round"/></svg>
+      <b>Plastik</b><span style="font-size:34px">uzun bir zincir</span>
+    </div>
+  </div>
+  <div class="note in" data-t="1.8" style="text-align:center">iki ayrı dünya</div>
+</section>
+
+<!-- 4 -->
+<section class="scene" data-slide="4" data-in="U" data-cam="push">
+  <div class="body in" data-t="0">Eski yöntem: yağı katılaştırma</div>
+  <div class="head2 in" data-t=".4">→ trans yağ <span class="mark" data-t="1.2">oluşuyordu</span></div>
+  <div class="rule" data-t=".5"></div>
+  <div style="display:flex;align-items:center;gap:30px;justify-content:center">
+    <div class="head2 pop" data-t="2" style="font-size:70px">trans yağ</div>
+    <svg class="pop" data-t="2.3" width="140" height="140" viewBox="0 0 140 140"><circle cx="70" cy="70" r="60" fill="none" stroke="#C8341E" stroke-width="12"/><path d="M28 112 L112 28" stroke="#C8341E" stroke-width="12"/></svg>
+    <div class="head2 pop" data-t="2" style="font-size:70px">plastik</div>
+  </div>
+  <div class="note pop" data-t="3" style="text-align:center">ilgisi yok</div>
+</section>
+
+<!-- 5 -->
+<section class="scene" data-slide="5" data-in="D" data-cam="pan">
+  <div class="body in" data-t="0" style="text-align:center">Sanayide oluşan trans yağ sınırı</div>
+  <div class="head" data-t=".3" style="text-align:center;font-size:190px;line-height:1"><span class="count" data-to="2" data-t=".4" data-dur="1.2">0</span> g</div>
+  <div class="fillbar in" data-t=".6"><i data-t=".7" style="--w:2%;background:var(--red)"></i></div>
+  <div class="head2 in" data-t="1.6" style="text-align:center;font-size:62px">her 100 g yağda en fazla</div>
+</section>
+
+<!-- 6 -->
+<section class="scene" data-slide="6" data-in="R" data-cam="pull">
+  <div class="head2 in" data-t="0">Söylentiye değil,<br><span class="mark" data-t=".8">etikete</span> bak</div>
+  <div class="rule" data-t=".4"></div>
+  <div style="display:grid;gap:18px">
+    <div class="body slideL" data-t="1" >✔ ürün adı</div>
+    <div class="body slideL" data-t="1.4">✔ yağ oranı</div>
+    <div class="body slideL" data-t="1.8">✔ trans yağ bilgisi</div>
+  </div>
+  <div class="stamp ok" data-t="2.6" style="font-size:80px">KAYITLI ÜRÜN</div>
+</section>
+
+<!-- 7 -->
+<section class="scene" data-slide="7" data-in="Z" data-cam="push">
+  <div class="head in" data-t="0" style="text-align:center">Sen de böyle mi<br>biliyordun?</div>
+  <div class="note pop" data-t=".9" style="text-align:center">yorumda tartışalım</div>
+  <div class="stamp ok" data-t="1.8" style="font-size:70px">KAYDET</div>
+</section>
+</body></html>
