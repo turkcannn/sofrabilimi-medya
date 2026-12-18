@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFF6E3;--coral:#FF5E3A;--lime:#C5D93A;--gold:#F5B700;--ink:#1E1A14;--wine:#A8132E;--pink:#FFD9D2}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:Poppins,"DejaVu Sans",sans-serif;color:var(--ink)}
+.handle{position:absolute;top:110px;width:100%;text-align:center;font-weight:800;font-size:44px;color:var(--ink)}
+.series{position:absolute;top:176px;left:50%;transform:translateX(-50%);font-size:30px;font-weight:800;letter-spacing:.12em;background:var(--lime);border:6px solid var(--ink);border-radius:999px;padding:8px 30px;white-space:nowrap}
+.scene{inset:300px 70px 470px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:36px}
+.card{background:#fff;border:8px solid var(--ink);box-shadow:12px 12px 0 var(--ink);border-radius:36px;padding:30px 40px;font-weight:800;text-align:center}
+.t{font-weight:800;font-size:90px;line-height:1.08;text-align:center;letter-spacing:-.02em}
+.m{font-weight:800;font-size:60px;line-height:1.15;text-align:center}
+.tilt1{transform:rotate(-3deg)}.tilt2{transform:rotate(2.5deg)}
+.cor{background:var(--coral);color:#fff}.gol{background:var(--gold)}.lim{background:var(--lime)}.wn{background:var(--wine);color:#fff}
+.row{display:flex;gap:26px;align-items:flex-end;justify-content:center}
+.shelf{width:900px;height:26px;background:#7A4A22;border:6px solid var(--ink);border-radius:8px;margin-top:-36px}
+.nm{font-size:40px;padding:14px 20px;width:200px;box-shadow:8px 8px 0 var(--ink);border-width:6px}
+.big{font-weight:800;font-size:150px;line-height:1}
+.chip{font-size:46px;font-weight:800;padding:16px 30px;border:6px solid var(--ink);border-radius:999px;box-shadow:8px 8px 0 var(--ink)}
+.x{display:inline-block;color:var(--coral)}
+.bar{width:860px;height:90px;border:8px solid var(--ink);border-radius:50px;background:#fff;overflow:hidden;position:relative;box-shadow:10px 10px 0 var(--ink)}
+.bar i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--wine);animation:fill 2.2s cubic-bezier(.3,.8,.3,1) both}
+.bar i.w2{background:var(--gold);animation-name:fill2}
+@keyframes fill{to{width:100%}}@keyframes fill2{to{width:100%}}
+.lab{width:430px;min-height:430px;font-size:36px;text-align:left;padding:26px 28px}
+.lab b{display:block;font-size:40px;margin-bottom:10px}
+.lab p{font-weight:600;font-size:33px;line-height:1.3}
+.stamp{position:absolute;font-weight:800;font-size:60px;padding:6px 26px;border:10px solid var(--coral);color:var(--coral);border-radius:18px;transform:rotate(-12deg);background:rgba(255,246,227,.9);animation:stp .4s cubic-bezier(.2,1.7,.4,1) both}
+@keyframes stp{from{opacity:0;transform:rotate(-12deg) scale(2.4)}to{opacity:1;transform:rotate(-12deg)}}
+.mag{animation:mag 2.4s ease-in-out infinite alternate both}
+@keyframes mag{from{transform:translate(-70px,-20px) rotate(-8deg)}to{transform:translate(70px,40px) rotate(6deg)}}
+.cover{background:#D2552F;color:#FFF3E0;align-items:center;justify-content:center;text-align:center;padding:0 60px;overflow:hidden}
+.cover:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,rgba(255,214,140,.5),transparent 62%)}
+.cover>*{position:relative}
+.cover .rz{font-weight:800;font-size:34px;color:#4A1C0C;background:#FFC94A;border:6px solid #3E2415;border-radius:999px;padding:12px 32px;margin-bottom:20px}
+.cover .h1{font-weight:800;font-size:96px;line-height:1.08;letter-spacing:-.02em;margin-top:20px}
+.cover .h1 em{font-style:normal;color:#FFC94A}
+.cover .dots{font-weight:800;font-size:150px;line-height:.6;color:#FFC94A;margin-top:30px}
+.hid{display:none}
+</style></head><body>
+<div class="handle">@sofrabilimi</div>
+<div class="series">ETİKET ŞAŞIRTMACASI</div>
+
+<section class="cover">
+  <div class="rz">ETİKET ŞAŞIRTMACASI</div>
+  <svg width="300" height="345" viewBox="0 0 200 230"><g transform="rotate(8 100 120)"><rect x="76" y="6" width="48" height="26" rx="6" fill="#1E1A14"/><rect x="76" y="26" width="48" height="8" fill="#C5D93A"/><path d="M82 34 H118 L122 78 C150 100 156 130 152 190 Q150 224 100 224 Q50 224 48 190 C44 130 50 100 78 78Z" fill="#A8132E" stroke="#3E2415" stroke-width="5"/><rect x="62" y="120" width="76" height="70" rx="10" fill="#FFF6E3"/><circle cx="100" cy="143" r="14" fill="#C41E3A"/><rect x="74" y="165" width="52" height="8" rx="4" fill="#A8132E"/></g></svg>
+  <div class="h1" style="margin-top:10px">Nar ekşisi yazıyor<br>ama içinde <em>şeker</em><br>de varsa…</div>
+</section>
+
+<!-- 1 -->
+<section class="scene" data-slide="1" data-in="Z" data-cam="push">
+  <svg class="bob" width="360" height="420" viewBox="0 0 200 230" data-t="0"><g><rect x="76" y="6" width="48" height="26" rx="6" fill="#1E1A14"/><path d="M82 34 H118 L122 78 C150 100 156 130 152 190 Q150 224 100 224 Q50 224 48 190 C44 130 50 100 78 78Z" fill="#A8132E" stroke="#1E1A14" stroke-width="5"/><rect x="62" y="120" width="76" height="70" rx="10" fill="#FFF6E3"/><circle cx="100" cy="143" r="14" fill="#C41E3A"/></g></svg>
+  <div class="t"><span class="pop" data-t=".1">Şişede</span> <span class="pop" data-t=".4" style="background:var(--gold);padding:0 18px;border-radius:20px">şeker</span><br><span class="pop" data-t=".7">ya da aroma?</span></div>
+  <div class="card cor tilt2 pop" data-t="1.3" style="font-size:80px"><span class="pulse" style="display:inline-block">?</span></div>
+</section>
+
+<!-- 2 -->
+<section class="scene" data-slide="2" data-in="L" data-cam="pan">
+  <div class="m flyUp" data-t="0">Aynı renk, aynı resim</div>
+  <div class="row">
+    <div class="card nm lim flyUp" data-t=".3">Nar Ekşisi</div>
+    <div class="card nm gol flyUp" data-t=".6">Nar Sosu</div>
+    <div class="card nm cor flyUp" data-t=".9">Narlı Sos</div>
+    <div class="card nm wn flyUp" data-t="1.2">Nar Aromalı Sos</div>
+  </div>
+  <div class="shelf unroll" data-t=".2"></div>
+  <div class="m in" data-t="2.2">Adları <span style="color:var(--coral)">farklı</span></div>
+</section>
+
+<!-- 3 -->
+<section class="scene" data-slide="3" data-in="R" data-cam="pull">
+  <div class="t zoom" data-t="0" style="font-size:80px">Nar ekşisi =</div>
+  <div class="row" style="align-items:center;gap:20px">
+    <div class="card lim drop" data-t=".4" style="font-size:80px">NAR</div>
+    <div class="big pop" data-t=".8">+</div>
+    <div class="card gol drop" data-t="1.1" style="font-size:80px">SU</div>
+  </div>
+  <div style="display:flex;flex-wrap:wrap;gap:18px;justify-content:center;width:900px">
+    <div class="chip cor slideL" data-t="2.6"><span class="x">✕</span> şeker şurubu</div>
+    <div class="chip cor slideR" data-t="3.1"><span class="x" style="color:#fff">✕</span> aroma</div>
+    <div class="chip cor slideL" data-t="3.6"><span class="x" style="color:#fff">✕</span> katkı maddesi</div>
+  </div>
+</section>
+
+<!-- 4 -->
+<section class="scene" data-slide="4" data-in="U" data-cam="push" style="gap:30px">
+  <div class="m in" data-t="0">Ad aynı, içindekiler bambaşka</div>
+  <div class="row" style="align-items:stretch;gap:30px">
+    <div class="card lab tilt1 slideL" data-t=".3"><b>NAR EKŞİSİ</b><p>su, şeker şurubu, aroma, renklendirici</p><div class="stamp hid-s" data-t="1.6" style="right:10px;bottom:30px;font-size:44px">OLMAZ</div></div>
+    <div class="card lab tilt2 slideR" data-t=".6"><b>NAR EKŞİSİ</b><p>nar suyu konsantresi, su</p><div class="chip lim pop" data-t="2.2" style="position:absolute;left:40px;bottom:26px;font-size:40px;box-shadow:none">✓ uyumlu</div></div>
+  </div>
+</section>
+
+<!-- 5 -->
+<section class="scene" data-slide="5" data-in="D" data-cam="pan">
+  <div class="card gol tilt1 drop" data-t=".1" style="font-size:90px;position:relative;padding:44px 60px">NAR SOSU<div class="stamp" data-t="1.4" style="right:-60px;top:70px;background:#fff">SATILAMAZ</div></div>
+  <div class="card tilt2 flyUp" data-t=".7" style="font-size:52px">nar ekşisi gibi görünen ürün</div>
+  <div class="card wn slideL" data-t="1.9" style="font-size:52px">yurt içinde artık yok</div>
+</section>
+
+<!-- 6 -->
+<section class="scene" data-slide="6" data-in="L" data-cam="pull">
+  <div class="card lim pop" data-t="0" style="font-size:70px">Şişeyi çevir</div>
+  <div style="position:relative;width:820px">
+    <div class="card in" data-t=".4" style="text-align:left;font-size:50px;display:grid;gap:22px;padding:36px 44px">
+      <div class="in" data-t=".6">☑ Adı: nar ekşisi mi?</div>
+      <div class="in" data-t="1.4">☑ İçinde yalnızca nar ve su mu?</div>
+      <div class="in" data-t="2.4">☑ Etiketli, üreticisi belli mi?</div>
+    </div>
+    <svg class="mag" data-t="0" width="200" height="200" viewBox="0 0 100 100" style="position:absolute;right:-40px;top:-70px"><circle cx="42" cy="42" r="28" fill="rgba(197,217,58,.35)" stroke="#1E1A14" stroke-width="9"/><path d="M62 62 L92 92" stroke="#1E1A14" stroke-width="12" stroke-linecap="round"/></svg>
+  </div>
+</section>
+
+<!-- 7 -->
+<section class="scene" data-slide="7" data-in="Z" data-cam="push">
+  <div class="card cor tilt1 zoom" data-t="0" style="font-size:84px;line-height:1.1;padding:44px 56px">Senin şişende<br>ne yazıyor?</div>
+  <div class="row" style="gap:20px">
+    <div class="chip lim flyUp" data-t="1.4">Yorum yap</div>
+    <div class="chip gol flyUp" data-t="1.8">Kaydet</div>
+  </div>
+  <svg class="bob" width="200" height="200" viewBox="0 0 100 100"><circle cx="50" cy="55" r="32" fill="#C41E3A" stroke="#1E1A14" stroke-width="6"/><path d="M38 26 L44 14 L50 24 L57 12 L62 26Z" fill="#A8132E" stroke="#1E1A14" stroke-width="5"/></svg>
+</section>
+</body></html>
