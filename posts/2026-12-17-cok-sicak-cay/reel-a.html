@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#24391A;--lime:#C5D93A;--gold:#F5B700;--coral:#FF5E3A;--cream:#FFF6E3;--ink:#1E1A14}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg);font-family:Poppins,"DejaVu Sans",sans-serif;color:var(--cream)}
+.handle{position:absolute;top:110px;width:100%;text-align:center;font-weight:700;font-size:40px;color:var(--lime)}
+.series{position:absolute;top:170px;width:100%;text-align:center;font-size:30px;font-weight:700;letter-spacing:.14em;color:var(--gold)}
+.scene{inset:260px 70px 470px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:36px}
+.cover{position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,#6B4A1A 0,#3E2415 55%,#2A180D 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;text-align:center;padding:0 70px}
+.big{font-weight:800;font-size:96px;line-height:1.08;text-align:center}
+.mid{font-weight:700;font-size:62px;line-height:1.15;text-align:center}
+.hl{color:var(--ink);background:var(--lime);padding:0 18px;border-radius:18px}
+.w{display:inline-block;opacity:0;animation:pop .5s cubic-bezier(.2,1.6,.4,1) both}
+@keyframes pop{from{opacity:0;transform:translateY(50px) scale(.6)}to{opacity:1;transform:none}}
+.in{opacity:0;animation:rise .6s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+.bob{animation:bob 1.6s ease-in-out infinite alternate both}
+@keyframes bob{from{transform:translateY(-10px) rotate(-3deg)}to{transform:translateY(10px) rotate(3deg)}}
+.steam{animation:st 1.4s ease-in-out infinite alternate both}
+@keyframes st{from{transform:translateY(0);opacity:.9}to{transform:translateY(-22px);opacity:.3}}
+.counter{font-weight:800;font-size:230px;line-height:1;color:var(--gold)}
+.therm{width:200px;height:560px;position:relative}
+.bar{width:860px;height:90px;border-radius:45px;background:rgba(255,246,227,.15);position:relative;overflow:hidden}
+.bar i{position:absolute;inset:0;width:0;background:linear-gradient(90deg,var(--gold),var(--coral));border-radius:45px;animation:fill 2.2s cubic-bezier(.3,.8,.3,1) both}
+@keyframes fill{to{width:70%}}
+.lim{position:absolute;left:65%;top:-20px;bottom:-20px;width:6px;background:var(--cream)}
+.chip{font-size:46px;font-weight:700;padding:22px 38px;border-radius:999px;opacity:0;animation:drop .6s cubic-bezier(.2,1.5,.4,1) both}
+@keyframes drop{from{opacity:0;transform:translateY(-120px) rotate(-8deg)}to{opacity:1;transform:none}}
+.strike{position:relative;display:inline-block}
+.strike:after{content:"";position:absolute;left:-6px;right:-6px;top:52%;height:12px;background:var(--coral);border-radius:6px;transform-origin:left;transform:scaleX(0);animation:strike .4s ease-out both;animation-delay:inherit}
+@keyframes strike{to{transform:scaleX(1)}}
+.stamp{font-weight:800;font-size:90px;color:var(--ink);background:var(--gold);padding:20px 50px;border-radius:18px;transform:rotate(-5deg);opacity:0;animation:stp .45s cubic-bezier(.3,1.8,.5,1) both}
+@keyframes stp{from{opacity:0;transform:rotate(-5deg) scale(2.4)}to{opacity:1;transform:rotate(-5deg) scale(1)}}
+.pulse{animation:pulse 1s ease-in-out infinite alternate both}
+@keyframes pulse{from{transform:scale(1)}to{transform:scale(1.07)}}
+.cups{display:flex;gap:50px}
+.blob{position:absolute;border-radius:50%;opacity:.16}
+</style></head><body>
+<div class="blob" style="width:900px;height:900px;background:var(--lime);left:-420px;top:-300px"></div>
+<div class="blob" style="width:700px;height:700px;background:var(--gold);right:-360px;bottom:120px"></div>
+<div class="handle">@sofrabilimi</div>
+<div class="series">DOĞRU BİLİNEN YANLIŞ</div>
+
+<section class="cover">
+  <svg width="420" height="360" viewBox="0 0 420 360"><path d="M110 120h200v110a80 80 0 0 1-80 80h-40a80 80 0 0 1-80-80z" fill="#FFF6E3"/><path d="M310 150h30a40 40 0 0 1 0 80h-30" fill="none" stroke="#FFF6E3" stroke-width="22"/><rect x="110" y="120" width="200" height="40" fill="#C8341E"/><path d="M160 90q-20-30 0-55M210 90q-20-30 0-55M260 90q-20-30 0-55" stroke="#F5B700" stroke-width="12" fill="none" stroke-linecap="round"/></svg>
+  <div style="font-weight:800;font-size:150px;line-height:1;color:#F5B700">65 °C</div>
+  <div style="font-weight:800;font-size:100px;line-height:1.1;color:#FFF3E0">ÇAY ÇOK<br>SICAK MI?</div>
+</section>
+
+<section class="scene" data-slide="1" data-in="U" data-cam="push">
+  <svg class="in" data-t="0" width="360" height="300" viewBox="0 0 420 360"><g class="steam"><path d="M160 90q-20-30 0-55M210 90q-20-30 0-55M260 90q-20-30 0-55" stroke="#F5B700" stroke-width="12" fill="none" stroke-linecap="round"/></g><path d="M110 120h200v110a80 80 0 0 1-80 80h-40a80 80 0 0 1-80-80z" fill="#FFF6E3"/><path d="M310 150h30a40 40 0 0 1 0 80h-30" fill="none" stroke="#FFF6E3" stroke-width="22"/></svg>
+  <div class="big"><span class="w" data-t=".2">“Ağzı</span> <span class="w" data-t=".45">yakmayan</span><br><span class="w hl" data-t=".8">çay,</span> <span class="w" data-t="1.05">çay değil”</span></div>
+  <div class="stamp" data-t="2.4">DOĞRU MU?</div>
+</section>
+
+<section class="scene" data-slide="2" data-in="L" data-cam="pan">
+  <div class="mid in" data-t="0">Mesele çay değil,</div>
+  <div class="big in" data-t=".4"><span class="hl">sıcaklığı</span></div>
+  <div class="bar in" data-t=".8"><i style="animation-delay:.8s"></i></div>
+</section>
+
+<section class="scene" data-slide="3" data-in="R" data-cam="pull">
+  <div class="mid in" data-t="0">Dünya Sağlık Örgütü</div>
+  <div class="counter in" data-t=".3"><span class="count" data-to="65" data-t=".3" data-dur="2">0</span> °C</div>
+  <div class="bar in" data-t=".6"><i style="animation-delay:.6s"></i><div class="lim"></div></div>
+  <div class="chip" data-t="2.6" style="background:var(--coral);color:#fff">üstü: çok sıcak</div>
+</section>
+
+<section class="scene" data-slide="4" data-in="Z" data-cam="push">
+  <div class="mid in" data-t="0">“Muhtemelen” =</div>
+  <div class="chip" data-t=".6" style="background:var(--lime);color:var(--ink)">insanda kanıt var</div>
+  <div class="chip" data-t="1.4" style="background:var(--gold);color:var(--ink)">ama henüz sınırlı</div>
+  <div class="big pulse in" data-t="2.2" style="font-size:150px">≠ kesin</div>
+</section>
+
+<section class="scene" data-slide="5" data-in="D" data-cam="pan">
+  <div class="mid in" data-t="0">İran'da çalışmalar</div>
+  <div class="cups">
+    <div class="chip" data-t=".5" style="background:var(--cream);color:var(--ink)">sıcak</div>
+    <div class="chip" data-t="1" style="background:var(--coral);color:#fff">çok sıcak</div>
+  </div>
+  <div class="counter in" data-t="1.6" style="font-size:160px;color:var(--coral)">↑ risk</div>
+  <div class="mid in" data-t="2.4">ilişki, kesin neden değil</div>
+</section>
+
+<section class="scene" data-slide="6" data-in="L" data-cam="pull">
+  <div class="big"><span class="w" data-t="0">Çayı</span> <span class="w hl" data-t=".3">bırakma</span></div>
+  <div class="mid in" data-t="1.2">Bardağa koy,</div>
+  <div class="counter in" data-t="1.6" style="font-size:110px">birkaç dakika<br>bekle</div>
+  <svg class="bob in" data-t="2.2" width="200" height="170" viewBox="0 0 420 360"><path d="M110 120h200v110a80 80 0 0 1-80 80h-40a80 80 0 0 1-80-80z" fill="#FFF6E3"/><path d="M310 150h30a40 40 0 0 1 0 80h-30" fill="none" stroke="#FFF6E3" stroke-width="22"/></svg>
+</section>
+
+<section class="scene" data-slide="7" data-in="U" data-cam="push">
+  <div class="big"><span class="w" data-t="0">Hemen</span> <span class="w hl" data-t=".3">mi?</span><br><span class="w" data-t=".7">Bekletip</span> <span class="w hl" data-t="1">mi?</span></div>
+  <div class="stamp pulse" data-t="1.8" style="font-size:70px">YORUMDA TARTIŞALIM</div>
+</section>
+</body></html>
